@@ -1,0 +1,19 @@
+{
+  "name": "Pink Belly Store",
+  "short_name": "Pink Belly",
+  "icons": [
+    {
+      "src": "/fineform-studio/sites/pink-belly/favicons/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/fineform-studio/sites/pink-belly/favicons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#180c1e",
+  "background_color": "#080307",
+  "display": "standalone"
+}

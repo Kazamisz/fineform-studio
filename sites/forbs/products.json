@@ -1,0 +1,2869 @@
+{
+  "empresa": {
+    "nome": "Forbs Móveis Planejados",
+    "segmento": "Loja de móveis",
+    "descricao_do_instagram": "📐 Móveis sob medida",
+    "endereco": "Av. Pedro Gonçalves, 244 - São Braz, Birigui - SP, 16202-059, Brasil",
+    "cidade": "Birigui",
+    "estado": "São Paulo",
+    "telefone": "+55 18 99662-3020",
+    "site": "http://wa.me/5518996623020",
+    "instagram": "https://www.instagram.com/forbsplanejados",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Forbs%20M%C3%B3veis%20Planejados&query_place_id=ChIJX1oh-woVlpQRt2iQbHB3OYg"
+  },
+  "produtos": [
+    {
+      "id": "projeto_c0cpzazpytd",
+      "titulo": "Balcão e armários planejados",
+      "categoria": "Escritórios",
+      "ambiente": "Comercial",
+      "descricao_curta": "Balcão e armários planejados, para comercial, em tons de branco, cinza e cinza claro.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta balcão e armários planejados por diferentes enquadramentos, com superfícies lisas, móveis em tom claro, nichos organizados em grade e fechaduras visíveis nas portas do armário. A composição visual utiliza tons de branco, cinza e cinza claro.",
+      "imagens": [
+        "instagram/C0cpzaZPyTd/01.webp",
+        "instagram/C0cpzaZPyTd/02.webp",
+        "instagram/C0cpzaZPyTd/03.webp"
+      ],
+      "palavras_chave": [
+        "Escritórios",
+        "branco",
+        "cinza",
+        "balcão planejado",
+        "Comercial",
+        "escritório",
+        "Escritório ou recepção",
+        "móveis para escritório",
+        "nichos organizadores",
+        "projeto comercial",
+        "móveis claros",
+        "mobiliário comercial"
+      ],
+      "confidence": 1.0,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_c0ozjaoomtq",
+      "titulo": "Dormitório planejado com armário e cabeceira",
+      "categoria": "Dormitórios",
+      "ambiente": "Quarto",
+      "descricao_curta": "Dormitório planejado com armário e cabeceira, para quarto, em tons de branco, preto e bege.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta dormitório planejado com armário e cabeceira por diferentes enquadramentos, com acabamento visual amadeirado, frentes de armário verticais, painel ripado na cabeceira e mesas de cabeceira com nichos abertos e gavetas visíveis. A composição visual utiliza tons de branco, preto e bege.",
+      "imagens": [
+        "instagram/C0OzJaoOmTQ/01.webp",
+        "instagram/C0OzJaoOmTQ/02.webp",
+        "instagram/C0OzJaoOmTQ/03.webp",
+        "instagram/C0OzJaoOmTQ/04.webp"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "branco",
+        "Dormitórios",
+        "preto",
+        "acabamento amadeirado",
+        "bege",
+        "cinza",
+        "armário",
+        "cabeceira ripada",
+        "mesa de cabeceira",
+        "marrom claro",
+        "quarto planejado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_c0znqvcle5l",
+      "titulo": "Armário com portas e estante integrada",
+      "categoria": "Armários",
+      "ambiente": "Quarto",
+      "descricao_curta": "Armário com portas e estante integrada, para quarto, em tons de branco, cinza e marrom.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta armário com portas e estante integrada por diferentes enquadramentos, com frentes de portas lisas em tom cinza, estrutura externa em tom cinza, interior da estante com acabamento visual amadeirado e prateleiras horizontais abertas. A composição visual utiliza tons de branco, cinza e marrom.",
+      "imagens": [
+        "instagram/C0zNQvCLe5L/01.webp",
+        "instagram/C0zNQvCLe5L/02.webp",
+        "instagram/C0zNQvCLe5L/03.webp",
+        "instagram/C0zNQvCLe5L/04.webp"
+      ],
+      "palavras_chave": [
+        "branco",
+        "Armários",
+        "cinza",
+        "Quarto",
+        "Dormitório",
+        "armário",
+        "Escritório",
+        "marrom",
+        "armário planejado",
+        "estante integrada",
+        "móveis sob medida",
+        "acabamento amadeirado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_c1igswovrek",
+      "titulo": "Painel de TV com fundo amadeirado e detalhes verticais",
+      "categoria": "Painéis",
+      "ambiente": "Não determinado",
+      "descricao_curta": "Painel de TV com fundo amadeirado e detalhes verticais, em tons de roxo, bege claro e branco.",
+      "descricao_comercial": "A imagem apresenta painel de tv com fundo amadeirado e detalhes verticais, com acabamento visual amadeirado no painel e na superfície lateral, painel com moldura ou elementos verticais salientes dispostos em série, televisor embutido ou fixado na estrutura central do painel e parede de fundo na cor roxa com inscrições em relevo na cor branca. A composição visual utiliza tons de roxo, bege claro e branco.",
+      "imagens": [],
+      "palavras_chave": [
+        "Painéis",
+        "Não determinado",
+        "roxo",
+        "bege claro",
+        "branco",
+        "preto",
+        "painel",
+        "painel de tv",
+        "painel amadeirado",
+        "decoração de parede",
+        "projeto corporativo",
+        "showroom"
+      ],
+      "confidence": 0.85,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_c3p77lqoy7e",
+      "titulo": "Cozinha planejada com armários superiores e inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários superiores e inferiores, em tons de branco, cinza claro e preto.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com armários superiores e inferiores por diferentes enquadramentos, com frentes de portas superiores lisas em tom cinza claro, frentes de portas inferiores com acabamento visual amadeirado, frentes de gavetas centrais alinhadas verticalmente e bancada de cor escura com borda elevada. A composição visual utiliza tons de branco, cinza claro e preto.",
+      "imagens": [
+        "instagram/C3P77lqOy7e/01.jpg",
+        "instagram/C3P77lqOy7e/02.jpg",
+        "instagram/C3P77lqOy7e/03.jpg",
+        "instagram/C3P77lqOy7e/04.jpg"
+      ],
+      "palavras_chave": [
+        "branco",
+        "cinza claro",
+        "preto",
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "cozinha planejada",
+        "móveis sob medida",
+        "Lavanderia",
+        "lavanderia planejada",
+        "área de serviço",
+        "tom amadeirado",
+        "armário superior"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_c3phwb0iz7h",
+      "titulo": "Cozinha planejada com armários, bancada e torre para eletrodomésticos",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários, bancada e torre para eletrodomésticos, em tons de preto, branco e cinza taupe.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta cozinha planejada com armários, bancada e torre para eletrodomésticos por diferentes enquadramentos, com frentes de armários lisas na cor cinza taupe, superfícies de bancada com padrão escuro speckle, disposição em l e geladeira de duas portas com painel frontal. A composição visual utiliza tons de preto, branco e cinza taupe.",
+      "imagens": [
+        "instagram/C3phwb0Iz7h/01.jpg",
+        "instagram/C3phwb0Iz7h/02.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "preto",
+        "branco",
+        "cozinha planejada",
+        "armários de cozinha",
+        "móveis planejados",
+        "cinza taupe",
+        "cozinha em L",
+        "design de interiores",
+        "cinza",
+        "cozinha cinza"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_c4qybybr8nq",
+      "titulo": "Cozinha planejada com armários e bancada",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários e bancada, em tons de cinza, preto e branco.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta cozinha planejada com armários e bancada por diferentes enquadramentos, com frentes de portas e gavetas lisas, torre alta com nicho aberto central, vão inferior sem porta sob a bancada e rodapé escuro nos móveis inferiores. A composição visual utiliza tons de cinza, preto e branco.",
+      "imagens": [
+        "instagram/C4QYbYBr8NQ/01.jpg",
+        "instagram/C4QYbYBr8NQ/02.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "cinza",
+        "preto",
+        "branco",
+        "cozinha planejada",
+        "móveis sob medida",
+        "armários cinza",
+        "bancada escura",
+        "cozinha moderna",
+        "balcão de cozinha",
+        "torre vertical"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_c5n7j3noqmw",
+      "titulo": "Cozinha planejada com armários, bancada e torre para forno",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários, bancada e torre para forno, em tons de preto, branco e cinza.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada com armários, bancada e torre para forno por diferentes enquadramentos, com disposição em l dos móveis inferiores, frentes de armários com acabamento fosco cinza, bancada com superfície escura e reflexiva e gavetas empilhadas na base. A composição visual utiliza tons de preto, branco e cinza.",
+      "imagens": [
+        "instagram/C5N7j3NOQmw/01.jpg",
+        "instagram/C5N7j3NOQmw/02.jpg",
+        "instagram/C5N7j3NOQmw/03.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "preto",
+        "branco",
+        "cozinha planejada",
+        "móveis sob medida",
+        "cinza",
+        "cozinha em L",
+        "torre para forno",
+        "armários de cozinha",
+        "armários cinza",
+        "cinza escuro"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_c6pkdi_p7le",
+      "titulo": "Guarda-roupa",
+      "categoria": "Armários",
+      "ambiente": "Quarto",
+      "descricao_curta": "Guarda-roupa, para quarto, em tons de branco e cinza.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta guarda-roupa por diferentes enquadramentos, com superfície frontal lisa, acabamento liso e uniforme, instalação encaixada em canto de parede e acabamento monocromático branco. A composição visual utiliza tons de branco e cinza.",
+      "imagens": [
+        "instagram/C6pKdI-P7Le/01.jpg",
+        "instagram/C6pKdI-P7Le/02.jpg",
+        "instagram/C6pKdI-P7Le/03.jpg"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "branco",
+        "Armários",
+        "cinza",
+        "guarda-roupa",
+        "armário",
+        "móvel planejado",
+        "porta deslizante",
+        "nichos",
+        "gavetas"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_c7hr4b7owhr",
+      "titulo": "Conjunto de Mesa, Banco e Armário",
+      "categoria": "Móveis",
+      "ambiente": "Escritório",
+      "descricao_curta": "Conjunto de Mesa, Banco e Armário, para escritório, em tons de marrom, preto e branco.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta conjunto de mesa, banco e armário por diferentes enquadramentos, com acabamento visual amadeirado, armário vertical composto por múltiplos compartimentos com portas, mesa e banco em formato retangular e frentes de armário com fechaduras visíveis. A composição visual utiliza tons de marrom, preto e branco.",
+      "imagens": [
+        "instagram/C7hR4B7OWHR/01.jpg",
+        "instagram/C7hR4B7OWHR/02.jpg",
+        "instagram/C7hR4B7OWHR/03.jpg",
+        "instagram/C7hR4B7OWHR/04.jpg"
+      ],
+      "palavras_chave": [
+        "marrom",
+        "preto",
+        "branco",
+        "armário",
+        "Móveis",
+        "Não determinado",
+        "mesa",
+        "banco",
+        "acabamento amadeirado",
+        "móveis planejados",
+        "Escritório",
+        "projeto integrado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_c12qeharvme",
+      "titulo": "Cozinha planejada com armários superiores, inferiores e bancada",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários superiores, inferiores e bancada, em tons de branco, preto e cinza.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada com armários superiores, inferiores e bancada por diferentes enquadramentos, com revestimento de parede com padrão geométrico em tons de cinza e branco, frentes lisas, superfície reflexiva na bancada e perfis metálicos aparentes nas gavetas e portas. A composição visual utiliza tons de branco, preto e cinza.",
+      "imagens": [
+        "instagram/C12QeHarVme/01.jpg",
+        "instagram/C12QeHarVme/02.jpg",
+        "instagram/C12QeHarVme/03.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "branco",
+        "preto",
+        "cinza",
+        "cozinha planejada",
+        "armários brancos",
+        "bancada escura",
+        "nicho",
+        "cozinha compacta",
+        "móveis sob medida",
+        "design contemporâneo"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_c35hoblrytj",
+      "titulo": "Painel para TV com rack suspenso",
+      "categoria": "Painéis",
+      "ambiente": "Sala de estar",
+      "descricao_curta": "Painel para TV com rack suspenso, para sala de estar, em tons de cinza escuro, cinza claro e bege claro.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta painel para tv com rack suspenso por diferentes enquadramentos, com painel com revestimento de padrão ripado vertical em tom escuro, rack suspenso horizontal com três frentes lisas, prateleira horizontal posicionada acima do televisor e iluminação linear embutida sob a prateleira superior. A composição visual utiliza tons de cinza escuro, cinza claro e bege claro.",
+      "imagens": [
+        "instagram/C35HObLrYtJ/01.jpg",
+        "instagram/C35HObLrYtJ/02.jpg",
+        "instagram/C35HObLrYtJ/03.jpg",
+        "instagram/C35HObLrYtJ/04.jpg"
+      ],
+      "palavras_chave": [
+        "Sala de estar",
+        "Painéis",
+        "cinza escuro",
+        "rack suspenso",
+        "móvel planejado",
+        "painel ripado",
+        "painel para TV",
+        "cinza claro",
+        "bege claro",
+        "branco",
+        "amarelo claro",
+        "painel de tv"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cm_rltouojb",
+      "titulo": "Mesa com estante e gaveteiro",
+      "categoria": "Escritórios",
+      "ambiente": "Não determinado",
+      "descricao_curta": "Mesa com estante e gaveteiro, em tons de branco, roxo e marrom.",
+      "descricao_comercial": "A imagem apresenta mesa com estante e gaveteiro, com superfície principal na cor branca, detalhe ripado vertical na parede em tom roxo, estante superior com prateleiras abertas e três gavetas inferiores com puxadores embutidos ou perfis aparentes. A composição visual utiliza tons de branco, roxo e marrom.",
+      "imagens": [
+        "instagram/Cm_rlTouoJb/01.webp"
+      ],
+      "palavras_chave": [
+        "Escritórios",
+        "Não determinado",
+        "branco",
+        "roxo",
+        "marrom",
+        "escritório",
+        "estação de trabalho",
+        "estante",
+        "gaveteiro",
+        "painel ripado",
+        "móveis planejados"
+      ],
+      "confidence": 0.85,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_cmafbpvr7rg",
+      "titulo": "Guarda-roupa",
+      "categoria": "Armários",
+      "ambiente": "Quarto",
+      "descricao_curta": "Guarda-roupa, para quarto, em tons de cinza e branco.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta guarda-roupa por diferentes enquadramentos, com frentes de portas lisas, perfis verticais nas portas, trilho superior visível e armário superior integrado cobrindo um vão. A composição visual utiliza tons de cinza e branco.",
+      "imagens": [
+        "instagram/CmaFBPvr7Rg/01.webp",
+        "instagram/CmaFBPvr7Rg/02.webp",
+        "instagram/CmaFBPvr7Rg/03.webp",
+        "instagram/CmaFBPvr7Rg/04.webp"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "cinza",
+        "Armários",
+        "branco",
+        "guarda-roupa",
+        "armário",
+        "móvel planejado",
+        "móveis planejados",
+        "Não determinado",
+        "móvel",
+        "organização",
+        "móveis"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cmbasd1ugi",
+      "titulo": "Divisória ripada com lustre esférico",
+      "categoria": "Painéis",
+      "ambiente": "Sala de estar",
+      "descricao_curta": "Divisória ripada com lustre esférico, para sala de estar, em tons de marrom, branco e bege.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta divisória ripada com lustre esférico por diferentes enquadramentos, com painel divisor composto por ripas verticais espaçadas, luminária pendente em formato esférico com vários pontos de luz, iluminação linear embutida próxima ao teto e uso de tons neutros na decoração. A composição visual utiliza tons de marrom, branco e bege.",
+      "imagens": [
+        "instagram/CmbaSD1ugI/01.webp",
+        "instagram/CmbaSD1ugI/02.webp"
+      ],
+      "palavras_chave": [
+        "Sala de estar",
+        "marrom",
+        "branco",
+        "bege",
+        "painel ripado",
+        "Sala de Jantar",
+        "Painéis",
+        "azul",
+        "divisor de ambientes",
+        "lustre decorativo",
+        "projeto de interiores",
+        "Salas de Jantar"
+      ],
+      "confidence": 1.0,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_cmh_lpwliyg",
+      "titulo": "Dormitório Planejado com Armário, Nichos de Canto e Cabeceira",
+      "categoria": "Móveis Infantis",
+      "ambiente": "Quarto",
+      "descricao_curta": "Dormitório Planejado com Armário, Nichos de Canto e Cabeceira, para quarto, em tons de branco, cinza e laranja.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta dormitório planejado com armário, nichos de canto e cabeceira por diferentes enquadramentos, com superfícies lisas, combinação de cores branco e laranja, nichos abertos em formato de canto e criado-mudo suspenso fixado na parede. A composição visual utiliza tons de branco, cinza e laranja.",
+      "imagens": [
+        "instagram/Cmh-lPwLIYg/01.webp",
+        "instagram/Cmh-lPwLIYg/02.webp",
+        "instagram/Cmh-lPwLIYg/03.webp",
+        "instagram/Cmh-lPwLIYg/04.webp"
+      ],
+      "palavras_chave": [
+        "branco",
+        "cinza",
+        "Móveis Infantis",
+        "laranja",
+        "quarto infantil",
+        "Escritórios",
+        "Não determinado",
+        "escritório",
+        "Quarto",
+        "dormitório planejado",
+        "armário",
+        "nichos de canto"
+      ],
+      "confidence": 1.0,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_cmmpqh4rqg",
+      "titulo": "Conjunto de armários com bancada",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Conjunto de armários com bancada, para cozinha, em tons de branco, preto e verde.",
+      "descricao_comercial": "O conjunto de 6 imagens apresenta conjunto de armários com bancada por diferentes enquadramentos, com acabamento visual amadeirado claro nos armários, frentes de portas com acabamento visual amadeirado claro, superfície de bancada escura e frentes de armário superiores em tons claros e uma porta verde. A composição visual utiliza tons de branco, preto e verde.",
+      "imagens": [
+        "instagram/CmMPQH4rQg/01.webp",
+        "instagram/CmMPQH4rQg/02.webp",
+        "instagram/CmMPQH4rQg/03.webp",
+        "instagram/CmMPQH4rQg/04.webp",
+        "instagram/CmMPQH4rQg/05.webp",
+        "instagram/CmMPQH4rQg/06.webp"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "branco",
+        "preto",
+        "Cozinhas Planejadas",
+        "verde",
+        "cozinha planejada",
+        "móveis sob medida",
+        "armários",
+        "móveis planejados",
+        "bege claro",
+        "armário de cozinha",
+        "gaveteiro"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cmofe8pux5p",
+      "titulo": "Dormitório planejado com cama, cabeceira, mesas de cabeceira suspensas e armário",
+      "categoria": "Armários",
+      "ambiente": "Quarto",
+      "descricao_curta": "Dormitório planejado com cama, cabeceira, mesas de cabeceira suspensas e armário, para quarto, em tons de branco, cinza e bege claro.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta dormitório planejado com cama, cabeceira, mesas de cabeceira suspensas e armário por diferentes enquadramentos, com acabamento visual amadeirado na cabeceira e no armário, mesas de cabeceira suspensas de cor branca, cabeceira com faixa horizontal integrada às mesas de cabeceira e armário com porta e superfície espelhada ou reflexiva. A composição visual utiliza tons de branco, cinza e bege claro.",
+      "imagens": [
+        "instagram/Cmofe8Pux5P/01.webp",
+        "instagram/Cmofe8Pux5P/02.webp",
+        "instagram/Cmofe8Pux5P/03.webp",
+        "instagram/Cmofe8Pux5P/04.webp",
+        "instagram/Cmofe8Pux5P/05.webp"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "branco",
+        "cinza",
+        "armário",
+        "móveis planejados",
+        "Armários",
+        "bege claro",
+        "guarda-roupa",
+        "espelho",
+        "penteadeira",
+        "quarto planejado",
+        "dormitório"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cmout2fufsd",
+      "titulo": "Cozinha planejada com armários, bancada e eletrodomésticos",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários, bancada e eletrodomésticos, em tons de cinza escuro, branco e preto.",
+      "descricao_comercial": "A imagem apresenta cozinha planejada com armários, bancada e eletrodomésticos, com frentes de armários e gavetas lisas, superfície escura com acabamento reflexivo na bancada, armários superiores com módulos fechados e abertos e modularidade planejada encaixada no espaço. A composição visual utiliza tons de cinza escuro, branco e preto.",
+      "imagens": [
+        "instagram/CmOUt2FuFsd/01.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "cinza escuro",
+        "branco",
+        "preto",
+        "cozinha planejada",
+        "armários de cozinha",
+        "móveis sob medida",
+        "cozinha cinza",
+        "design de interiores"
+      ],
+      "confidence": 0.65,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cmrndwwouzw",
+      "titulo": "Armários planejados para cozinha",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Armários planejados para cozinha, em tons de preto, bege claro e bronze.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta armários planejados para cozinha por diferentes enquadramentos, com portas lisas sem puxadores aparentes, superfície de bancada preta e brilhante, armários superiores em diferentes alturas e nichos abertos integrados aos armários. A composição visual utiliza tons de preto, bege claro e bronze.",
+      "imagens": [
+        "instagram/CmrNdWWOUzW/01.webp",
+        "instagram/CmrNdWWOUzW/02.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "preto",
+        "cozinha planejada",
+        "armários superiores",
+        "armários inferiores",
+        "bancada escura",
+        "bege claro",
+        "bronze",
+        "nichos",
+        "branco",
+        "marrom"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cmspqwtpy4d",
+      "titulo": "Painel com rack suspenso e prateleiras",
+      "categoria": "Painéis",
+      "ambiente": "Sala de Estar",
+      "descricao_curta": "Painel com rack suspenso e prateleiras, para sala de estar, em tons de branco e amadeirado.",
+      "descricao_comercial": "A imagem apresenta painel com rack suspenso e prateleiras, com painel com detalhe ripado vertical em acabamento visual amadeirado, móvel inferior suspenso com superfícies brancas e lisas, duas prateleiras horizontais com acabamento visual amadeirado e cortina com pregas verticais ao lado do painel. A composição visual utiliza tons de branco e amadeirado.",
+      "imagens": [
+        "instagram/CmSPQwTPy4d/01.webp"
+      ],
+      "palavras_chave": [
+        "Sala de Estar",
+        "Painéis",
+        "Branco",
+        "Amadeirado",
+        "painel para tv",
+        "rack suspenso",
+        "painel ripado",
+        "prateleiras",
+        "móveis planejados"
+      ],
+      "confidence": 0.65,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cmtjg84un7o",
+      "titulo": "Painel com detalhe ripado vertical e passagem integrada",
+      "categoria": "Painéis",
+      "ambiente": "Não determinado",
+      "descricao_curta": "Painel com detalhe ripado vertical e passagem integrada, em tons de branco, marrom e marrom claro.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta painel com detalhe ripado vertical e passagem integrada por diferentes enquadramentos, com acabamento visual amadeirado, painel composto por ripas verticais alinhadas, seção em painel ripado que se estende formando uma abertura vertical e detalhe ripado vertical contínuo. A composição visual utiliza tons de branco, marrom e marrom claro.",
+      "imagens": [
+        "instagram/Cmtjg84uN7o/01.webp",
+        "instagram/Cmtjg84uN7o/02.webp",
+        "instagram/Cmtjg84uN7o/03.webp"
+      ],
+      "palavras_chave": [
+        "Painéis",
+        "Não determinado",
+        "branco",
+        "painel",
+        "ripado",
+        "amadeirado",
+        "parede",
+        "decoração",
+        "Marrom",
+        "marrom claro",
+        "painel ripado",
+        "acabamento amadeirado"
+      ],
+      "confidence": 1.0,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_cmuldo6vwk0",
+      "titulo": "Painel com rack suspenso",
+      "categoria": "Painéis",
+      "ambiente": "Sala de estar",
+      "descricao_curta": "Painel com rack suspenso, para sala de estar, em tons de marrom, preto e branco.",
+      "descricao_comercial": "A imagem apresenta painel com rack suspenso, com painel vertical com detalhe ripado, acabamento visual amadeirado no painel, rack suspenso horizontal com quatro divisões frontais e televisor apoiado sobre o rack e fixado à frente do painel. A composição visual utiliza tons de marrom, preto e branco.",
+      "imagens": [
+        "instagram/CmUlDo6vWk0/01.webp"
+      ],
+      "palavras_chave": [
+        "Sala de estar",
+        "Painéis",
+        "Marrom",
+        "Preto",
+        "Branco",
+        "painel",
+        "rack suspenso",
+        "ripado",
+        "painel de tv"
+      ],
+      "confidence": 0.65,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cmw17akjcxy",
+      "titulo": "Conjunto de armários planejados para cozinha com churrasqueira",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Área de lazer ou espaço gourmet",
+      "descricao_curta": "Conjunto de armários planejados para cozinha com churrasqueira, para área de lazer ou espaço gourmet, em tons de cinza, tons terrosos e preto.",
+      "descricao_comercial": "A imagem apresenta conjunto de armários planejados para cozinha com churrasqueira, com frentes de armário lisas na cor cinza, puxadores embutidos ou lineares horizontais, bancada com superfície escura e aspecto brilhante e churrasqueira construída em alvenaria com tijolos aparentes. A composição visual utiliza tons de cinza, tons terrosos e preto.",
+      "imagens": [
+        "instagram/CmW17AKJcxY/01.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Área de lazer ou espaço gourmet",
+        "cinza",
+        "tons terrosos",
+        "preto",
+        "cozinha planejada",
+        "espaço gourmet",
+        "armários cinza",
+        "churrasqueira",
+        "área de lazer",
+        "móveis sob medida"
+      ],
+      "confidence": 0.85,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_cmwjw0guua4",
+      "titulo": "Gabinete suspenso com bancada",
+      "categoria": "Banheiros",
+      "ambiente": "Banheiro",
+      "descricao_curta": "Gabinete suspenso com bancada, para banheiro, em tons de preto, branco e cinza.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta gabinete suspenso com bancada por diferentes enquadramentos, com gabinete com frentes de gaveta escuras, bancada superior com superfície reflexiva preta, cuba de formato retangular sobreposta e instalação suspensa na parede. A composição visual utiliza tons de preto, branco e cinza.",
+      "imagens": [
+        "instagram/CmwJW0guUa4/01.webp",
+        "instagram/CmwJW0guUa4/02.webp"
+      ],
+      "palavras_chave": [
+        "Banheiro",
+        "preto",
+        "branco",
+        "cinza",
+        "Banheiros",
+        "gabinete suspenso",
+        "cuba de apoio",
+        "bancada",
+        "móveis planejados",
+        "Armários",
+        "gabinete de banheiro",
+        "banheiro planejado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cmzsuokptyi",
+      "titulo": "Painel Ripado com Criado-Mudo Suspenso",
+      "categoria": "Painéis",
+      "ambiente": "Quarto",
+      "descricao_curta": "Painel Ripado com Criado-Mudo Suspenso, para quarto, em tons de branco, bege e bege claro.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta painel ripado com criado-mudo suspenso por diferentes enquadramentos, com acabamento visual amadeirado com padrão de ripas verticais, painel cobrindo a parede principal do ambiente, criado-mudo de cor branca fixado de forma suspensa e gavetas inferiores com detalhes horizontais. A composição visual utiliza tons de branco, bege e bege claro.",
+      "imagens": [
+        "instagram/CmzSUokpTyI/01.webp",
+        "instagram/CmzSUokpTyI/02.webp",
+        "instagram/CmzSUokpTyI/03.webp"
+      ],
+      "palavras_chave": [
+        "Branco",
+        "Painéis",
+        "Quarto",
+        "Bege",
+        "painel ripado",
+        "quarto planejado",
+        "Sala de estar",
+        "criado-mudo suspenso",
+        "cabeceira",
+        "painel amadeirado",
+        "Dormitórios",
+        "bege claro"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cn1wkutu5gw",
+      "titulo": "Balcão com quatro portas",
+      "categoria": "Armários",
+      "ambiente": "Não determinado",
+      "descricao_curta": "Balcão com quatro portas, em tons de branco, cinza claro e cinza escuro.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta balcão com quatro portas por diferentes enquadramentos, com frentes de portas lisas, puxadores verticais contrastantes, estrutura com superfícies de tom cinza claro e bordas e estrutura superior em tom cinza médio. A composição visual utiliza tons de branco, cinza claro e cinza escuro.",
+      "imagens": [
+        "instagram/Cn1wKUtu5Gw/01.webp",
+        "instagram/Cn1wKUtu5Gw/02.webp"
+      ],
+      "palavras_chave": [
+        "Armários",
+        "Não determinado",
+        "branco",
+        "armário",
+        "móvel",
+        "cinza claro",
+        "cinza escuro",
+        "balcão",
+        "quatro portas",
+        "cinza",
+        "prateleiras",
+        "organização"
+      ],
+      "confidence": 1.0,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_cnemtr_uagp",
+      "titulo": "Painel para TV com móvel suspenso e armário integrado",
+      "categoria": "Painéis",
+      "ambiente": "Sala de Estar",
+      "descricao_curta": "Painel para TV com móvel suspenso e armário integrado, para sala de estar, em tons de branco, bege e cinza escuro.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta painel para tv com móvel suspenso e armário integrado por diferentes enquadramentos, com superfícies lisas, móvel suspenso com frentes em tom claro e detalhes em acabamento visual amadeirado, painel de parede estendendo-se do piso ao teto em tom claro e cortinas franzidas do teto ao chão. A composição visual utiliza tons de branco, bege e cinza escuro.",
+      "imagens": [
+        "instagram/CnemTr-uagp/01.webp",
+        "instagram/CnemTr-uagp/02.webp"
+      ],
+      "palavras_chave": [
+        "Sala de Estar",
+        "Painéis",
+        "branco",
+        "bege",
+        "painel de tv",
+        "móvel suspenso",
+        "projeto planejado",
+        "cinza escuro",
+        "móveis sob medida",
+        "decoração clean",
+        "marrom",
+        "decoração de interiores"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cnkdhi6pc8t",
+      "titulo": "Armário planejado de canto em L",
+      "categoria": "Armários",
+      "ambiente": "Quarto",
+      "descricao_curta": "Armário planejado de canto em L, para quarto, em tons de branco e cinza.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta armário planejado de canto em l por diferentes enquadramentos, com frentes de portas lisas, disposição em l ocupando duas paredes adjacentes, puxadores longos instalados na vertical e altura do armário estendendo-se até próximo ao teto. A composição visual utiliza tons de branco e cinza.",
+      "imagens": [
+        "instagram/Cnkdhi6PC8T/01.webp",
+        "instagram/Cnkdhi6PC8T/02.webp",
+        "instagram/Cnkdhi6PC8T/03.webp",
+        "instagram/Cnkdhi6PC8T/04.webp"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "branco",
+        "cinza",
+        "Armários",
+        "armário",
+        "closet",
+        "móveis planejados",
+        "planejado",
+        "canto",
+        "puxador vertical",
+        "iluminação linear",
+        "armário planejado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cnpgwvgoons",
+      "titulo": "Painel e rack para TV",
+      "categoria": "Painéis",
+      "ambiente": "Sala de estar",
+      "descricao_curta": "Painel e rack para TV, para sala de estar, em tons de marrom, bege e branco.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta painel e rack para tv por diferentes enquadramentos, com acabamento visual amadeirado no painel, frentes de gaveta ou compartimentos inferiores lisas, nicho aberto acima dos compartimentos fechados e televisor apoiado sobre o móvel. A composição visual utiliza tons de marrom, bege e branco.",
+      "imagens": [
+        "instagram/CnPGwVgOOns/01.webp",
+        "instagram/CnPGwVgOOns/02.webp"
+      ],
+      "palavras_chave": [
+        "Sala de estar",
+        "Painéis",
+        "marrom",
+        "bege",
+        "branco",
+        "painel para TV",
+        "rack",
+        "móvel planejado",
+        "painel amadeirado",
+        "painel de tv",
+        "rack suspenso",
+        "moveis planejados"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_co4onoxucni",
+      "titulo": "Cozinha integrada com ilha",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha integrada com ilha, em tons de branco, azul e cinza.",
+      "descricao_comercial": "O conjunto de 6 imagens apresenta cozinha integrada com ilha por diferentes enquadramentos, com frentes de gavetas e portas com molduras em relevo, armários com frentes em tom azul, ilha central com bancada de superfície clara pontilhada e bancos altos com encosto trançado em tom azul. A composição visual utiliza tons de branco, azul e cinza.",
+      "imagens": [
+        "instagram/Co4onoXuCnI/01.webp",
+        "instagram/Co4onoXuCnI/02.webp",
+        "instagram/Co4onoXuCnI/03.webp",
+        "instagram/Co4onoXuCnI/04.webp",
+        "instagram/Co4onoXuCnI/05.webp",
+        "instagram/Co4onoXuCnI/06.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "branco",
+        "cozinha planejada",
+        "Cozinha",
+        "armários azuis",
+        "azul",
+        "cinza",
+        "móveis sob medida",
+        "cozinha integrada",
+        "ilha central",
+        "área gourmet",
+        "azul escuro"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cocfu28otnn",
+      "titulo": "Gabinete de Banheiro com Portas e Gavetas",
+      "categoria": "Banheiros",
+      "ambiente": "Banheiro",
+      "descricao_curta": "Gabinete de Banheiro com Portas e Gavetas, em tons de branco, cinza e marrom.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta gabinete de banheiro com portas e gavetas por diferentes enquadramentos, com frentes de portas e gavetas lisas, gabinete com instalação suspensa, acabamento visual amadeirado no móvel lateral e puxadores individuais em cada porta e gaveta. A composição visual utiliza tons de branco, cinza e marrom.",
+      "imagens": [
+        "instagram/CoCfU28OtnN/01.webp",
+        "instagram/CoCfU28OtnN/02.webp",
+        "instagram/CoCfU28OtnN/03.webp",
+        "instagram/CoCfU28OtnN/04.webp"
+      ],
+      "palavras_chave": [
+        "Banheiro",
+        "branco",
+        "cinza",
+        "marrom",
+        "Banheiros",
+        "gabinete suspenso",
+        "móveis planejados",
+        "bancada",
+        "vaso sanitario",
+        "Armários",
+        "gabinete de banheiro",
+        "móvel planejado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_coif3gvphhz",
+      "titulo": "Cozinha planejada em L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada em L, em tons de branco, preto e cinza.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada em l por diferentes enquadramentos, com frentes de portas e gavetas lisas, disposição em l dos móveis, superfície escura com aparência brilhante na bancada e revestimento de parede texturizado em tons terrosos e claros na área central. A composição visual utiliza tons de branco, preto e cinza.",
+      "imagens": [
+        "instagram/CoIf3gvPHHz/01.webp",
+        "instagram/CoIf3gvPHHz/02.webp",
+        "instagram/CoIf3gvPHHz/03.webp",
+        "instagram/CoIf3gvPHHz/04.webp"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "branco",
+        "preto",
+        "cozinha planejada",
+        "cinza",
+        "armários de cozinha",
+        "marrom",
+        "móveis sob medida",
+        "cozinha em L",
+        "móveis em L",
+        "cozinha cinza"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cpdw0eslhbd",
+      "titulo": "Cozinha planejada com bancada e armários",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com bancada e armários, em tons de cinza, preto e branco.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta cozinha planejada com bancada e armários por diferentes enquadramentos, com frentes de armários lisas, superfícies com acabamento fosco, bancada com superfície escura e iluminação linear embutida no teto. A composição visual utiliza tons de cinza, preto e branco.",
+      "imagens": [
+        "instagram/CpDW0ESLHBd/01.webp",
+        "instagram/CpDW0ESLHBd/02.webp",
+        "instagram/CpDW0ESLHBd/03.webp",
+        "instagram/CpDW0ESLHBd/04.webp",
+        "instagram/CpDW0ESLHBd/05.webp"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "cinza",
+        "cozinha planejada",
+        "preto",
+        "armários",
+        "ilha central",
+        "design contemporâneo",
+        "branco",
+        "móveis sob medida",
+        "bege",
+        "projeto sob medida"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cpiafompzpj",
+      "titulo": "Torre de armário embutida com espaço para eletrodoméstico",
+      "categoria": "Armários",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Torre de armário embutida com espaço para eletrodoméstico, para cozinha, em tons de branco, cinza e azul escuro.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta torre de armário embutida com espaço para eletrodoméstico por diferentes enquadramentos, com torre vertical com múltiplos compartimentos, portas superiores e inferiores com acabamento reflexivo e tom amarelado/dourado, estrutura externa de cor cinza escura e nicho central aberto com um eletrodoméstico instalado. A composição visual utiliza tons de branco, cinza e azul escuro.",
+      "imagens": [
+        "instagram/CpiaFOmpzpJ/01.webp",
+        "instagram/CpiaFOmpzpJ/02.webp",
+        "instagram/CpiaFOmpzpJ/03.webp",
+        "instagram/CpiaFOmpzpJ/04.webp"
+      ],
+      "palavras_chave": [
+        "branco",
+        "Armários",
+        "cinza",
+        "nicho para micro-ondas",
+        "Cozinha",
+        "Azul escuro",
+        "móvel planejado",
+        "portas reflexivas",
+        "Marrom",
+        "torre de armario",
+        "cozinha planejada",
+        "Cozinha ou Sala de Jantar"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cpvbi2focze",
+      "titulo": "Cozinha planejada com armários modulados",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários modulados, em tons de branco, bege e preto.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada com armários modulados por diferentes enquadramentos, com frentes de portas e gavetas lisas, acabamento visual fosco ou semibrilho na cor branca, perfis metálicos lineares integrados às portas e módulos verticais alinhados ao teto. A composição visual utiliza tons de branco, bege e preto.",
+      "imagens": [
+        "instagram/CpVbi2fOcze/01.webp",
+        "instagram/CpVbi2fOcze/02.webp",
+        "instagram/CpVbi2fOcze/03.webp"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "branco",
+        "Cozinhas Planejadas",
+        "bege",
+        "preto",
+        "cozinha planejada",
+        "armários brancos",
+        "móveis modulados",
+        "marcenaria planejada",
+        "cozinha moderna",
+        "móveis sob medida",
+        "torre de armários"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cqk1hqzukxf",
+      "titulo": "Cozinha planejada com armários superiores, inferiores, torre de eletrodomésticos e bancada em L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários superiores, inferiores, torre de eletrodomésticos e bancada em L, em tons de preto, branco e bege claro.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com armários superiores, inferiores, torre de eletrodomésticos e bancada em l por diferentes enquadramentos, com frentes de portas e gavetas lisas, disposição em l, acabamento visual brilhante ou reflexivo nas frentes superiores e bancada com superfície escura e reflexiva. A composição visual utiliza tons de preto, branco e bege claro.",
+      "imagens": [
+        "instagram/CqK1hQzuKXF/01.webp",
+        "instagram/CqK1hQzuKXF/02.webp",
+        "instagram/CqK1hQzuKXF/03.webp",
+        "instagram/CqK1hQzuKXF/04.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "preto",
+        "branco",
+        "cozinha planejada",
+        "armários de cozinha",
+        "móveis sob medida",
+        "bege claro",
+        "cinza claro",
+        "cozinha em L",
+        "bancada em L",
+        "torre quente"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_crdbltiuwgg",
+      "titulo": "Cozinha planejada em L com armários superiores e inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada em L com armários superiores e inferiores, em tons de preto, branco e cinza escuro.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada em l com armários superiores e inferiores por diferentes enquadramentos, com disposição em l, frentes lisas, perfis horizontais metálicos nas frentes e nichos abertos nos armários superiores. A composição visual utiliza tons de preto, branco e cinza escuro.",
+      "imagens": [
+        "instagram/CrdbltiuwGG/01.webp",
+        "instagram/CrdbltiuwGG/02.webp",
+        "instagram/CrdbltiuwGG/03.webp",
+        "instagram/CrdbltiuwGG/04.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "preto",
+        "branco",
+        "cozinha planejada",
+        "cinza escuro",
+        "móveis planejados",
+        "cozinha em L",
+        "armários cinza",
+        "bancada escura",
+        "móveis sob medida",
+        "design contemporâneo"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cs4peqtvcnf",
+      "titulo": "Gabinete suspenso com cuba de apoio",
+      "categoria": "Banheiros",
+      "ambiente": "Banheiro",
+      "descricao_curta": "Gabinete suspenso com cuba de apoio, para banheiro, em tons de branco e preto.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta gabinete suspenso com cuba de apoio por diferentes enquadramentos, com frentes de gaveta lisas, duas fileiras de gavetas, puxadores horizontais na parte superior de cada frente de gaveta e cuba de apoio instalada sobre a bancada. A composição visual utiliza tons de branco e preto.",
+      "imagens": [
+        "instagram/Cs4PeqtvCnf/01.webp",
+        "instagram/Cs4PeqtvCnf/02.webp",
+        "instagram/Cs4PeqtvCnf/03.webp"
+      ],
+      "palavras_chave": [
+        "Banheiro",
+        "branco",
+        "preto",
+        "cuba de apoio",
+        "Banheiros",
+        "gabinete para banheiro",
+        "móvel planejado",
+        "móvel suspenso",
+        "banheiro planejado",
+        "gabinete branco e preto",
+        "Gabinetes",
+        "gavetas"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cs6nuiguw_s",
+      "titulo": "Cozinha planejada em L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada em L, em tons de preto, branco e cinza claro.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada em l por diferentes enquadramentos, com rodapé escuro, frentes de armários e gavetas lisas, bancada com superfície escura e aspecto brilhante e nicho aberto inferior. A composição visual utiliza tons de preto, branco e cinza claro.",
+      "imagens": [
+        "instagram/Cs6NuIguw_s/01.webp",
+        "instagram/Cs6NuIguw_s/02.webp",
+        "instagram/Cs6NuIguw_s/03.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "preto",
+        "branco",
+        "cozinha planejada",
+        "Cozinha",
+        "cinza claro",
+        "armários de cozinha",
+        "cozinha em L",
+        "bancada escura",
+        "design de interiores",
+        "Cozyna",
+        "móveis cinza"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cswbd53ou8k",
+      "titulo": "Cozinha planejada com balcão, pia e armários",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com balcão, pia e armários, em tons de cinza, preto e branco.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com balcão, pia e armários por diferentes enquadramentos, com frentes de armários e gavetas lisas, puxadores embutidos ou discretos, superfícies horizontais escuras e revestimento de parede com padrão em relevo geométrico. A composição visual utiliza tons de cinza, preto e branco.",
+      "imagens": [
+        "instagram/CsWBD53Ou8k/01.webp",
+        "instagram/CsWBD53Ou8k/02.webp",
+        "instagram/CsWBD53Ou8k/03.webp",
+        "instagram/CsWBD53Ou8k/04.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "cinza",
+        "preto",
+        "branco",
+        "Área gourmet",
+        "cozinha planejada",
+        "móveis planejados",
+        "bancada escura",
+        "nichos",
+        "marrom",
+        "armários cinza"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_ctmffceue5i",
+      "titulo": "Painel para TV com móveis suspensos e nichos",
+      "categoria": "Painéis",
+      "ambiente": "Sala de Estar",
+      "descricao_curta": "Painel para TV com móveis suspensos e nichos, para sala de estar, em tons de cinza e marrom.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta painel para tv com móveis suspensos e nichos por diferentes enquadramentos, com acabamento visual amadeirado, frentes lisas, detalhe ripado vertical e móveis fixados na parede. A composição visual utiliza tons de cinza e marrom.",
+      "imagens": [
+        "instagram/CtMFFCeuE5i/01.webp",
+        "instagram/CtMFFCeuE5i/02.webp",
+        "instagram/CtMFFCeuE5i/03.webp"
+      ],
+      "palavras_chave": [
+        "Sala de Estar",
+        "Painéis",
+        "cinza",
+        "marrom",
+        "painel para TV",
+        "móvel suspenso",
+        "painel ripado",
+        "móveis planejados",
+        "painel",
+        "rack suspenso",
+        "ripado",
+        "design contemporâneo"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cu5jho2vebm",
+      "titulo": "Dormitório planejado",
+      "categoria": "Quartos",
+      "ambiente": "Quarto",
+      "descricao_curta": "Dormitório planejado, para quarto, em tons de bege claro, branco e azul claro.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta dormitório planejado por diferentes enquadramentos, com frentes de armário lisas, painel com detalhe ripado vertical, armário com portas verticais estendendo-se até próximo ao teto e armário superior integrado acima da porta. A composição visual utiliza tons de bege claro, branco e azul claro.",
+      "imagens": [
+        "instagram/Cu5JhO2veBM/01.webp",
+        "instagram/Cu5JhO2veBM/02.webp",
+        "instagram/Cu5JhO2veBM/03.webp"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "bege claro",
+        "branco",
+        "quarto planejado",
+        "azul claro",
+        "dormitório",
+        "painel ripado",
+        "móveis planejados",
+        "Quartos",
+        "marrom",
+        "armário embutido",
+        "Dormitórios"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cujzkrjuhgm",
+      "titulo": "Cozinha planejada com armários e bancadas",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários e bancadas, em tons de branco, tons amadeirados claros e amadeirado claro.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada com armários e bancadas por diferentes enquadramentos, com frentes de armários lisas e brancas, superfícies de trabalho com acabamento visual amadeirado, gavetas e portas verticais integradas e rodapés escuros. A composição visual utiliza tons de branco, tons amadeirados claros e amadeirado claro.",
+      "imagens": [
+        "instagram/CujzkrjuHgm/01.webp",
+        "instagram/CujzkrjuHgm/02.webp",
+        "instagram/CujzkrjuHgm/03.webp"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "branco",
+        "cozinha planejada",
+        "armários brancos",
+        "bancada amadeirada",
+        "tons amadeirados claros",
+        "marcenaria",
+        "amadeirado claro",
+        "armários planejados",
+        "móveis brancos",
+        "torre alta"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cuo46nglnwu",
+      "titulo": "Cozinha planejada com armários superiores e inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários superiores e inferiores, em tons de branco, preto e cinza escuro.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada com armários superiores e inferiores por diferentes enquadramentos, com frentes de portas e gavetas lisas, combinação de superfícies em tons de cinza escuro e branco, bancada com padrão escuro e superfícies reflexivas e puxadores embutidos ou discretos na cor prata. A composição visual utiliza tons de branco, preto e cinza escuro.",
+      "imagens": [
+        "instagram/Cuo46NgLnWu/01.webp",
+        "instagram/Cuo46NgLnWu/02.webp",
+        "instagram/Cuo46NgLnWu/03.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "branco",
+        "preto",
+        "cozinha planejada",
+        "armários de cozinha",
+        "cinza escuro",
+        "móveis sob medida",
+        "bancada escura",
+        "cozinha moderna",
+        "design de interiores",
+        "cinza"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cupudu5levp",
+      "titulo": "Cozinha Planejada em L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha Planejada em L, em tons de branco, preto e cinza.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada em l por diferentes enquadramentos, com móveis inferiores com portas e gavetas de frentes lisas, bancada com superfície escura, parede com revestimento decorativo geométrico ao redor da janela e eletrodomésticos embutidos. A composição visual utiliza tons de branco, preto e cinza.",
+      "imagens": [
+        "instagram/CuPUdu5Levp/01.webp",
+        "instagram/CuPUdu5Levp/02.webp",
+        "instagram/CuPUdu5Levp/03.webp"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "branco",
+        "preto",
+        "cozinha planejada",
+        "cinza",
+        "tons cinza e azulado",
+        "armários inferiores",
+        "bancada escura",
+        "eletrodomésticos embutidos",
+        "marcenaria para cozinha",
+        "balcão inferior"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cuxesxvpjh1",
+      "titulo": "Cozinha planejada com bancada em L e torre para eletrodomésticos",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com bancada em L e torre para eletrodomésticos, em tons de cinza claro, preto e branco.",
+      "descricao_comercial": "A imagem apresenta cozinha planejada com bancada em l e torre para eletrodomésticos, com frentes de portas e gavetas lisas, módulos superiores e inferiores combinando tons claros e acabamento visual amadeirado nas laterais, bancada com superfície escura e bordas retas e organização em l integrando área de pia, cocção e armazenamento. A composição visual utiliza tons de cinza claro, preto e branco.",
+      "imagens": [
+        "instagram/CuXesxVPJH1/01.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "cinza claro",
+        "preto",
+        "branco",
+        "tonalidade amadeirada",
+        "cozinha planejada",
+        "móveis sob medida",
+        "cozinha em L",
+        "armários de cozinha",
+        "bancada escura",
+        "torre quente"
+      ],
+      "confidence": 0.65,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cvw_lthoffm",
+      "titulo": "Cozinha planejada em L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada em L, em tons de branco, cinza e preto.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta cozinha planejada em l por diferentes enquadramentos, com frentes de armários lisas, bancada com superfície escura e reflexiva, disposição em l e ilha central com padrão visual marmorizado. A composição visual utiliza tons de branco, cinza e preto.",
+      "imagens": [
+        "instagram/Cvw_lThOFFm/01.webp",
+        "instagram/Cvw_lThOFFm/02.webp",
+        "instagram/Cvw_lThOFFm/03.webp",
+        "instagram/Cvw_lThOFFm/04.webp",
+        "instagram/Cvw_lThOFFm/05.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "branco",
+        "cozinha planejada",
+        "armários de cozinha",
+        "cinza",
+        "preto",
+        "cozinha em L",
+        "cozinha cinza",
+        "móveis sob medida",
+        "ilha central",
+        "móveis planejados"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cwaakuxo4me",
+      "titulo": "Cozinha planejada com bancada em L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com bancada em L, em tons de branco, preto e marrom.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com bancada em l por diferentes enquadramentos, com disposição em l, bancada com superfície escura e reflexiva, frentes de armários inferiores na cor branca e armários superiores com combinação de branco e acabamento visual amadeirado. A composição visual utiliza tons de branco, preto e marrom.",
+      "imagens": [
+        "instagram/CwAakuxO4Me/01.webp",
+        "instagram/CwAakuxO4Me/02.webp",
+        "instagram/CwAakuxO4Me/03.webp",
+        "instagram/CwAakuxO4Me/04.webp"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "branco",
+        "preto",
+        "marrom",
+        "cozinha planejada",
+        "móveis sob medida",
+        "armários de cozinha",
+        "cozinha em L",
+        "tons amadeirados",
+        "design de interiores",
+        "balcão em L"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cx7_wtpudg2",
+      "titulo": "Armários em L",
+      "categoria": "Armários",
+      "ambiente": "Closet",
+      "descricao_curta": "Armários em L, para closet, em tons de cinza, bege e branco.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta armários em l por diferentes enquadramentos, com frentes de portas lisas, disposição em l cobrindo as paredes, perfis verticais entre as portas e superfícies de tons neutros. A composição visual utiliza tons de cinza, bege e branco.",
+      "imagens": [
+        "instagram/Cx7_wtPuDg2/01.webp",
+        "instagram/Cx7_wtPuDg2/02.webp"
+      ],
+      "palavras_chave": [
+        "Closet",
+        "Armários",
+        "cinza",
+        "bege",
+        "projeto planejado",
+        "tons neutros",
+        "frentes lisas",
+        "Closets",
+        "branco",
+        "tons amadeirados",
+        "closet planejado",
+        "organização"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cxnhxcvucbp",
+      "titulo": "Painel Ripado com Porta Embutida e Nicho Suspenso",
+      "categoria": "Painéis",
+      "ambiente": "Sala",
+      "descricao_curta": "Painel Ripado com Porta Embutida e Nicho Suspenso, para sala, em tons de marrom, branco e marrom amadeirado.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta painel ripado com porta embutida e nicho suspenso por diferentes enquadramentos, com acabamento visual amadeirado, painel cobrindo a parede com frisos verticais repetitivos, porta integrada ao painel com alinhamento visual e nicho horizontal fixado na parte inferior do painel principal. A composição visual utiliza tons de marrom, branco e marrom amadeirado.",
+      "imagens": [
+        "instagram/CxnhxCvuCBp/01.jpg",
+        "instagram/CxnhxCvuCBp/02.jpg",
+        "instagram/CxnhxCvuCBp/03.jpg"
+      ],
+      "palavras_chave": [
+        "Painéis",
+        "painel ripado",
+        "nicho suspenso",
+        "Sala",
+        "Marrom",
+        "painel amadeirado",
+        "porta embutida",
+        "Branco",
+        "painel para sala",
+        "projeto planejado",
+        "marcenaria integrada",
+        "Marrom amadeirado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cxp8jvduvt6",
+      "titulo": "Armário com portas e estante integrada",
+      "categoria": "Armários",
+      "ambiente": "Quarto",
+      "descricao_curta": "Armário com portas e estante integrada, para quarto, em tons de branco, amadeirado e tons de marrom amadeirado.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta armário com portas e estante integrada por diferentes enquadramentos, com frentes lisas, piso com padrão listrado amadeirado, acabamento monocromático claro e prateleiras abertas na lateral. A composição visual utiliza tons de branco, amadeirado e tons de marrom amadeirado.",
+      "imagens": [
+        "instagram/Cxp8jVduvT6/01.webp",
+        "instagram/Cxp8jVduvT6/02.webp",
+        "instagram/Cxp8jVduvT6/03.webp",
+        "instagram/Cxp8jVduvT6/04.webp",
+        "instagram/Cxp8jVduvT6/05.webp"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "Armários",
+        "branco",
+        "armário",
+        "móveis planejados",
+        "estante",
+        "prateleiras",
+        "guarda-roupa",
+        "bancada",
+        "projeto planejado",
+        "móveis sob medida",
+        "amadeirado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cxskzfkr7y6",
+      "titulo": "Cozinha planejada com bancada em L e armários inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com bancada em L e armários inferiores, em tons de preto, branco e bege claro.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada com bancada em l e armários inferiores por diferentes enquadramentos, com rodapé inferior escuro, frentes de portas e gavetas lisas, disposição em l dos móveis e bancada e superfície de bancada escura com reflexos. A composição visual utiliza tons de preto, branco e bege claro.",
+      "imagens": [
+        "instagram/Cxskzfkr7y6/01.jpg",
+        "instagram/Cxskzfkr7y6/02.jpg",
+        "instagram/Cxskzfkr7y6/03.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "preto",
+        "branco",
+        "cozinha planejada",
+        "móveis sob medida",
+        "bancada em L",
+        "armários inferiores",
+        "bege claro",
+        "design contemporâneo",
+        "tons neutros",
+        "nichos abertos"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cxx86kjudft",
+      "titulo": "Composição de estante, painel e bancada",
+      "categoria": "Escritórios",
+      "ambiente": "Escritório",
+      "descricao_curta": "Composição de estante, painel e bancada, para escritório, em tons de branco e marrom.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta composição de estante, painel e bancada por diferentes enquadramentos, com estante alta com divisórias horizontais, painel vertical com divisão em blocos retangulares e acabamento visual amadeirado, bancada horizontal fixa e iluminação embutida no teto. A composição visual utiliza tons de branco e marrom.",
+      "imagens": [
+        "instagram/CxX86kjudft/01.jpg",
+        "instagram/CxX86kjudft/02.jpg"
+      ],
+      "palavras_chave": [
+        "Escritório",
+        "Escritórios",
+        "branco",
+        "marrom",
+        "estante",
+        "painel",
+        "bancada",
+        "móveis planejados",
+        "mobiliário planejado",
+        "acabamento amadeirado"
+      ],
+      "confidence": 1.0,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_cxxnm9olksu",
+      "titulo": "Móveis planejados para cozinha com bancada e armários",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Móveis planejados para cozinha com bancada e armários, em tons de preto, cinza-claro e branco.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta móveis planejados para cozinha com bancada e armários por diferentes enquadramentos, com frentes de portas e gavetas lisas, superfície escura na bancada, puxadores embutidos ou discretos na cor escura e armários superiores suspensos. A composição visual utiliza tons de preto, cinza-claro e branco.",
+      "imagens": [
+        "instagram/CxxnM9OLKSU/01.webp",
+        "instagram/CxxnM9OLKSU/02.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "preto",
+        "cozinha planejada",
+        "bancada escura",
+        "móveis sob medida",
+        "design contemporâneo",
+        "cinza-claro",
+        "branco",
+        "armários de cozinha",
+        "cinza claro",
+        "vermelho"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cy0nljvu4wa",
+      "titulo": "Painel e Armário Integrado",
+      "categoria": "Painéis",
+      "ambiente": "Não determinado",
+      "descricao_curta": "Painel e Armário Integrado, em tons de marrom claro, cinza e branco.",
+      "descricao_comercial": "A imagem apresenta painel e armário integrado, com acabamento visual amadeirado no painel e na porta, frentes lisas no balcão inferior e tampo branco no balcão inferior. A composição visual utiliza tons de marrom claro, cinza e branco.",
+      "imagens": [
+        "instagram/Cy0nljvu4wA/01.webp"
+      ],
+      "palavras_chave": [
+        "Painéis",
+        "Não determinado",
+        "marrom claro",
+        "cinza",
+        "branco",
+        "painel",
+        "armário",
+        "porta embutida",
+        "balcão inferior",
+        "acabamento amadeirado"
+      ],
+      "confidence": 0.85,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_cynumynoqfq",
+      "titulo": "Painel de TV e Balcão Suspenso",
+      "categoria": "Painéis",
+      "ambiente": "Sala de Estar",
+      "descricao_curta": "Painel de TV e Balcão Suspenso, para sala de estar, em tons de marrom claro, cinza e branco.",
+      "descricao_comercial": "A imagem apresenta painel de tv e balcão suspenso, com acabamento visual amadeirado, painel vertical com detalhe ripado, balcão suspenso fixado na parede e três portas ou frentes no balcão. A composição visual utiliza tons de marrom claro, cinza e branco.",
+      "imagens": [
+        "instagram/CynuMYNOQfQ/01.webp"
+      ],
+      "palavras_chave": [
+        "Sala de Estar",
+        "Painéis",
+        "marrom claro",
+        "cinza",
+        "branco",
+        "preto",
+        "painel de tv",
+        "balcão suspenso",
+        "painel ripado",
+        "móveis planejados",
+        "iluminação embutida"
+      ],
+      "confidence": 0.65,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_cz_3cd5lzlv",
+      "titulo": "Cozinha planejada com armários superiores e inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários superiores e inferiores, em tons de branco, cinza claro e bege claro.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com armários superiores e inferiores por diferentes enquadramentos, com frentes de armários na cor branca, gavetas com perfis horizontais, portas de armário com perfil de puxador integrado e nichos abertos na parte inferior do armário superior. A composição visual utiliza tons de branco, cinza claro e bege claro.",
+      "imagens": [
+        "instagram/Cz_3Cd5LZlv/01.webp",
+        "instagram/Cz_3Cd5LZlv/02.webp",
+        "instagram/Cz_3Cd5LZlv/03.webp",
+        "instagram/Cz_3Cd5LZlv/04.webp"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "branco",
+        "Cozinhas Planejadas",
+        "móveis planejados",
+        "balcão",
+        "cozinha planejada",
+        "armários",
+        "cinza claro",
+        "armário branco",
+        "projeto sob medida",
+        "organização",
+        "bege claro"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_czbyv1hl5nc",
+      "titulo": "Cozinha planejada com armários, bancada e espaço para eletrodomésticos",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários, bancada e espaço para eletrodomésticos, em tons de preto, cinza e branco.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com armários, bancada e espaço para eletrodomésticos por diferentes enquadramentos, com frentes de armários lisas na cor cinza, disposição em l dos móveis, espaço dedicado para geladeira integrado aos armários e nicho para micro-ondas. A composição visual utiliza tons de preto, cinza e branco.",
+      "imagens": [
+        "instagram/CzbYV1HL5Nc/01.webp",
+        "instagram/CzbYV1HL5Nc/02.webp",
+        "instagram/CzbYV1HL5Nc/03.webp",
+        "instagram/CzbYV1HL5Nc/04.webp"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "preto",
+        "Cozinhas Planejadas",
+        "cinza",
+        "branco",
+        "cozinha planejada",
+        "móveis planejados",
+        "armários de cozinha",
+        "cozinha em L",
+        "design de interiores",
+        "móveis sob medida",
+        "cozinha modulada"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_czeg3n1om0r",
+      "titulo": "armário com painel ripado",
+      "categoria": "Armários",
+      "ambiente": "Quarto ou Escritório",
+      "descricao_curta": "armário com painel ripado, para quarto ou escritório, em tons de bege, cinza-claro e bege-acinzentado.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta armário com painel ripado por diferentes enquadramentos, com acabamento monocromático, frentes lisas no armário, painel de parede com recortes verticais e armário com estrutura embutida. A composição visual utiliza tons de bege, cinza-claro e bege-acinzentado.",
+      "imagens": [
+        "instagram/CzEG3N1Om0r/01.webp",
+        "instagram/CzEG3N1Om0r/02.webp",
+        "instagram/CzEG3N1Om0r/03.webp",
+        "instagram/CzEG3N1Om0r/04.webp"
+      ],
+      "palavras_chave": [
+        "painel ripado",
+        "Bege",
+        "Armários",
+        "Quarto",
+        "design contemporâneo",
+        "gaveteiro",
+        "Quarto ou Escritório",
+        "cinza-claro",
+        "bege-acinzentado",
+        "armário planejado",
+        "marcenaria",
+        "dormitório"
+      ],
+      "confidence": 1.0,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_czorub_ojhm",
+      "titulo": "Cozinha com armários planejados e bancada",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha com armários planejados e bancada, em tons de branco e preto.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha com armários planejados e bancada por diferentes enquadramentos, com frentes de portas e gavetas lisas na cor branca, puxadores em perfis horizontais metálicos, bancada com padrão escuro e pontilhado brilhante e armários superiores dispostos em diferentes alturas. A composição visual utiliza tons de branco e preto.",
+      "imagens": [
+        "instagram/CzoRUb-Ojhm/01.webp",
+        "instagram/CzoRUb-Ojhm/02.webp",
+        "instagram/CzoRUb-Ojhm/03.webp"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "branco",
+        "preto",
+        "cozinha planejada",
+        "Cozinha",
+        "armários brancos",
+        "bancada escura",
+        "móveis sob medida",
+        "cozinha integrada",
+        "armários de cozinha",
+        "nichos abertos",
+        "Cozinha integrada com área de serviço"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dbbzan2ucgg",
+      "titulo": "Projeto de Cozinha Integrada com Área Gourmet",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Área gourmet",
+      "descricao_curta": "Projeto de Cozinha Integrada com Área Gourmet, em tons de cinza, marrom e preto.",
+      "descricao_comercial": "A imagem apresenta projeto de cozinha integrada com área gourmet, com frentes de portas e gavetas lisas, bancada com superfície escura e brilhante, revestimento vertical com padrão ferrugem ao redor da churrasqueira e iluminação embutida no teto. A composição visual utiliza tons de cinza, marrom e preto.",
+      "imagens": [
+        "instagram/DBbzaN2uCGg/01.jpg"
+      ],
+      "palavras_chave": [
+        "Área gourmet",
+        "Cozinhas Planejadas",
+        "cinza",
+        "marrom",
+        "preto",
+        "bege",
+        "cozinha planejada",
+        "móveis sob medida",
+        "churrasqueira",
+        "design contemporâneo"
+      ],
+      "confidence": 0.85,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_dbhwgjoysva",
+      "titulo": "Gabinete suspenso para banheiro com bancada e espelho iluminado",
+      "categoria": "Banheiros Planejados",
+      "ambiente": "Banheiro",
+      "descricao_curta": "Gabinete suspenso para banheiro com bancada e espelho iluminado, em tons de cinza, bege e branco.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta gabinete suspenso para banheiro com bancada e espelho iluminado por diferentes enquadramentos, com gabinete com instalação suspensa, frentes de gavetas e portas lisas, ausência de puxadores externos aparentes e espelho com bordas iluminadas por faixa luminosa contínua. A composição visual utiliza tons de cinza, bege e branco.",
+      "imagens": [
+        "instagram/DBhWgJoySVa/01.jpg",
+        "instagram/DBhWgJoySVa/02.jpg"
+      ],
+      "palavras_chave": [
+        "Banheiro",
+        "cinza",
+        "bege",
+        "branco",
+        "gabinete suspenso",
+        "espelho iluminado",
+        "móveis para banheiro",
+        "Banheiros Planejados",
+        "banheiro planejado",
+        "bancada marmorizada",
+        "Banheiros",
+        "bancada"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dbsbhx8vikn",
+      "titulo": "Cozinha planejada com armários aéreos e inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários aéreos e inferiores, em tons de preto, branco e cinza claro.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta cozinha planejada com armários aéreos e inferiores por diferentes enquadramentos, com disposição em l, acabamento visual amadeirado, armários aéreos em tom cinza claro com frentes lisas e armários inferiores em tom bege acinzentado com frentes lisas. A composição visual utiliza tons de preto, branco e cinza claro.",
+      "imagens": [
+        "instagram/DBSBhx8viKn/01.jpg",
+        "instagram/DBSBhx8viKn/02.jpg",
+        "instagram/DBSBhx8viKn/03.jpg",
+        "instagram/DBSBhx8viKn/04.jpg",
+        "instagram/DBSBhx8viKn/05.jpg"
+      ],
+      "palavras_chave": [
+        "Preto",
+        "branco",
+        "Banheiro",
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "Cinza claro",
+        "cozinha planejada",
+        "armários",
+        "Sala de Estar",
+        "marrom",
+        "acabamento amadeirado",
+        "ripado vertical"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dbutq66rywn",
+      "titulo": "Armário com espelho e prateleiras",
+      "categoria": "Banheiros",
+      "ambiente": "Banheiro",
+      "descricao_curta": "Armário com espelho e prateleiras, para banheiro, em tons de branco, cinza e bege claro.",
+      "descricao_comercial": "O conjunto de 6 imagens apresenta armário com espelho e prateleiras por diferentes enquadramentos, com superfícies lisas, superfícies de cor branca, superfícies brancas lisas e móveis planejados integrados à parede. A composição visual utiliza tons de branco, cinza e bege claro.",
+      "imagens": [
+        "instagram/DBuTQ66RYWN/01.jpg",
+        "instagram/DBuTQ66RYWN/02.jpg",
+        "instagram/DBuTQ66RYWN/03.jpg",
+        "instagram/DBuTQ66RYWN/04.jpg",
+        "instagram/DBuTQ66RYWN/05.jpg",
+        "instagram/DBuTQ66RYWN/06.jpg"
+      ],
+      "palavras_chave": [
+        "branco",
+        "Banheiro",
+        "cinza",
+        "Quarto",
+        "moveis planejados",
+        "bancada",
+        "prateleiras",
+        "Banheiros",
+        "Armários",
+        "armario planejado",
+        "Escritório",
+        "projeto planejado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dcid_dduelg",
+      "titulo": "Cozinha planejada com armários e balcão",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários e balcão, em tons de preto, branco e azul escuro.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com armários e balcão por diferentes enquadramentos, com frentes de portas e gavetas lisas, armários superiores alinhados horizontalmente, puxadores pequenos redondos e superfície da bancada de tom escuro com padrão pontilhado. A composição visual utiliza tons de preto, branco e azul escuro.",
+      "imagens": [
+        "instagram/DCID_dDuelg/01.jpg",
+        "instagram/DCID_dDuelg/02.jpg",
+        "instagram/DCID_dDuelg/03.jpg",
+        "instagram/DCID_dDuelg/04.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "Preto",
+        "Branco",
+        "cozinha planejada",
+        "móveis sob medida",
+        "Azul escuro",
+        "Cinza",
+        "armários de cozinha",
+        "cozinha azul",
+        "bancada escura",
+        "balcão de cozinha"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dcjtrlxuggd",
+      "titulo": "Cozinha planejada com armários, bancada e torre com iluminação interna",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários, bancada e torre com iluminação interna, em tons de branco, preto e bege.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta cozinha planejada com armários, bancada e torre com iluminação interna por diferentes enquadramentos, com frentes de armários lisas, acabamento visual em tom bege, bancada com superfície reflexiva de padrão escuro e pontilhado e iluminação interna visível na torre vertical. A composição visual utiliza tons de branco, preto e bege.",
+      "imagens": [
+        "instagram/DCjTRlxuggD/01.jpg",
+        "instagram/DCjTRlxuggD/02.jpg",
+        "instagram/DCjTRlxuggD/03.jpg",
+        "instagram/DCjTRlxuggD/04.jpg",
+        "instagram/DCjTRlxuggD/05.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "branco",
+        "preto",
+        "cozinha planejada",
+        "armários de cozinha",
+        "bancada escura",
+        "móveis sob medida",
+        "cozinha em L",
+        "bege",
+        "design de interiores",
+        "cinza"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dcp81mcof5g",
+      "titulo": "Cozinha planejada com armários superiores e inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários superiores e inferiores, em tons de cinza, preto e branco.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com armários superiores e inferiores por diferentes enquadramentos, com frentes de portas e gavetas lisas, puxadores embutidos ou ausência de puxadores aparentes, distribuição linear dos armários superiores e inferiores e acabamento visual amadeirado em detalhes internos dos nichos e painel superior. A composição visual utiliza tons de cinza, preto e branco.",
+      "imagens": [
+        "instagram/DCP81mcOf5G/01.jpg",
+        "instagram/DCP81mcOf5G/02.jpg",
+        "instagram/DCP81mcOf5G/03.jpg",
+        "instagram/DCP81mcOf5G/04.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "cinza",
+        "preto",
+        "Cozinhas Planejadas",
+        "branco",
+        "cozinha planejada",
+        "armários de cozinha",
+        "cozinha cinza",
+        "bancada escura",
+        "marrom",
+        "design de interiores",
+        "móveis planejados"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dcxpe4ysnpf",
+      "titulo": "Balcão inferior com portas e gavetas",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Balcão inferior com portas e gavetas, para cozinha, em tons de preto, cinza claro e cinza.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta balcão inferior com portas e gavetas por diferentes enquadramentos, com frentes de portas e gavetas lisas, puxadores horizontais embutidos ou aplicados na borda superior, superfície da bancada escura com borda espessa e rodapé com acabamento escuro. A composição visual utiliza tons de preto, cinza claro e cinza.",
+      "imagens": [
+        "instagram/DCXPE4YSNPf/01.jpg",
+        "instagram/DCXPE4YSNPf/02.jpg",
+        "instagram/DCXPE4YSNPf/03.jpg",
+        "instagram/DCXPE4YSNPf/04.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "preto",
+        "Cozinhas Planejadas",
+        "cinza claro",
+        "cinza",
+        "cozinha planejada",
+        "design contemporâneo",
+        "bancada",
+        "Banheiro",
+        "balcão inferior",
+        "armário de cozinha",
+        "móveis sob medida"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dd7zq5hug19",
+      "titulo": "Cozinha planejada com armários superiores e inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários superiores e inferiores, em tons de preto, cinza e marrom.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com armários superiores e inferiores por diferentes enquadramentos, com iluminação embutida sob os armários superiores, frentes de armários com tom cinza, estrutura interna e detalhes com acabamento visual amadeirado e bancada de cor escura. A composição visual utiliza tons de preto, cinza e marrom.",
+      "imagens": [
+        "instagram/DD7Zq5HuG19/01.jpg",
+        "instagram/DD7Zq5HuG19/02.jpg",
+        "instagram/DD7Zq5HuG19/03.jpg",
+        "instagram/DD7Zq5HuG19/04.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "preto",
+        "cozinha planejada",
+        "cinza",
+        "móveis planejados",
+        "armários de cozinha",
+        "marrom",
+        "móveis sob medida",
+        "cozinha cinza",
+        "bancada escura",
+        "cinza escuro"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_ddfcn5fuvnv",
+      "titulo": "Painel com rack suspenso",
+      "categoria": "Painéis",
+      "ambiente": "Sala de Estar",
+      "descricao_curta": "Painel com rack suspenso, para sala de estar, em tons de marrom, cinza e branco.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta painel com rack suspenso por diferentes enquadramentos, com acabamento visual amadeirado na parede e divisória, painel central cinza com superfície lisa e reflexiva, ripado vertical com faixas de iluminação linear integrada e móvel suspenso horizontal na cor cinza. A composição visual utiliza tons de marrom, cinza e branco.",
+      "imagens": [
+        "instagram/DDfcn5fuvNV/01.jpg",
+        "instagram/DDfcn5fuvNV/02.jpg",
+        "instagram/DDfcn5fuvNV/03.jpg",
+        "instagram/DDfcn5fuvNV/04.jpg"
+      ],
+      "palavras_chave": [
+        "Sala de Estar",
+        "Painéis",
+        "Marrom",
+        "Cinza",
+        "painel",
+        "painel ripado",
+        "móvel suspenso",
+        "acabamento amadeirado",
+        "rack suspenso",
+        "ripado",
+        "Branco",
+        "painel de TV"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_ddh1babr_14",
+      "titulo": "Bancada com armários inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Bancada com armários inferiores, para cozinha, em tons de cinza, preto e branco.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta bancada com armários inferiores por diferentes enquadramentos, com frentes de portas e gavetas lisas na cor cinza, perfis horizontais escuros acima das portas, bancada superior com superfície escura e bordas retas e rodapé inferior recuado. A composição visual utiliza tons de cinza, preto e branco.",
+      "imagens": [
+        "instagram/DDh1BabR_14/01.jpg",
+        "instagram/DDh1BabR_14/02.jpg",
+        "instagram/DDh1BabR_14/03.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "cinza",
+        "Cozinhas Planejadas",
+        "preto",
+        "branco",
+        "design contemporâneo",
+        "armários inferiores",
+        "bancada",
+        "cozinha planejada",
+        "móveis planejados",
+        "armários cinzas",
+        "ilha central"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_ddrvojiojjb",
+      "titulo": "Painel para TV com rack suspenso e detalhe ripado",
+      "categoria": "Painéis",
+      "ambiente": "Sala de Estar",
+      "descricao_curta": "Painel para TV com rack suspenso e detalhe ripado, para sala de estar, em tons de branco, marrom e cinza claro.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta painel para tv com rack suspenso e detalhe ripado por diferentes enquadramentos, com acabamento visual amadeirado no painel e na porta, superfície lisa nas frentes do rack suspenso, detalhe ripado vertical posicionado à esquerda e iluminação direcionada por spots embutidos no sanca de gesso. A composição visual utiliza tons de branco, marrom e cinza claro.",
+      "imagens": [
+        "instagram/DDRvojiOJjB/01.jpg",
+        "instagram/DDRvojiOJjB/02.jpg",
+        "instagram/DDRvojiOJjB/03.jpg",
+        "instagram/DDRvojiOJjB/04.jpg"
+      ],
+      "palavras_chave": [
+        "Sala de Estar",
+        "Painéis",
+        "Rack suspenso",
+        "Ripado",
+        "Móveis planejados",
+        "Branco",
+        "Marrom",
+        "Cinza claro",
+        "painel",
+        "Painel para TV",
+        "cinza",
+        "Não determinado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_ddxiiwlor8g",
+      "titulo": "Cozinha planejada",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada, em tons de branco, preto e bege.",
+      "descricao_comercial": "O conjunto de 7 imagens apresenta cozinha planejada por diferentes enquadramentos, com frentes de gaveta lisas, frentes de armário lisas na cor branca, composição linear de mobiliário e nicho aberto em um dos armários superiores. A composição visual utiliza tons de branco, preto e bege.",
+      "imagens": [
+        "instagram/DDxIIwlOR8G/01.jpg",
+        "instagram/DDxIIwlOR8G/02.jpg",
+        "instagram/DDxIIwlOR8G/03.jpg",
+        "instagram/DDxIIwlOR8G/04.jpg",
+        "instagram/DDxIIwlOR8G/05.jpg",
+        "instagram/DDxIIwlOR8G/06.jpg",
+        "instagram/DDxIIwlOR8G/07.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "branco",
+        "preto",
+        "bege",
+        "cinza-taupe",
+        "armários brancos",
+        "Cozinhas Planejadas",
+        "Painéis",
+        "painel",
+        "móvel planejado",
+        "Sala de estar",
+        "móveis planejados"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_deqwr1ivpbh",
+      "titulo": "Ambiente corporativo com recepção e painel com logotipo",
+      "categoria": "Escritórios",
+      "ambiente": "Recepção / Escritório",
+      "descricao_curta": "Ambiente corporativo com recepção e painel com logotipo, para recepção / escritório, em tons de roxo, verde e dourado.",
+      "descricao_comercial": "A imagem apresenta ambiente corporativo com recepção e painel com logotipo, com parede com revestimento roxo, painel de parede com padrão vertical, logotipo aplicado na parede e iluminação interna de ambiente. A composição visual utiliza tons de roxo, verde e dourado.",
+      "imagens": [
+        "instagram/DEQwR1ivPbH/01.jpg"
+      ],
+      "palavras_chave": [
+        "Escritórios",
+        "Recepção / Escritório",
+        "roxo",
+        "verde",
+        "dourado",
+        "preto",
+        "escritório",
+        "recepção",
+        "painel",
+        "ambiente corporativo",
+        "logotipo"
+      ],
+      "confidence": 0.85,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_dh9lwbmrn59",
+      "titulo": "Cozinha planejada com nicho e bancada",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com nicho e bancada, em tons de cinza, branco e tons amadeirados.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com nicho e bancada por diferentes enquadramentos, com frentes de armário lisas e foscas em tom cinza, acabamento visual amadeirado em bancadas e nichos, composição horizontal e armários superiores alinhados. A composição visual utiliza tons de cinza, branco e tons amadeirados.",
+      "imagens": [
+        "instagram/DH9LWBmRn59/01.jpg",
+        "instagram/DH9LWBmRn59/02.jpg",
+        "instagram/DH9LWBmRn59/03.jpg",
+        "instagram/DH9LWBmRn59/04.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "cinza",
+        "Cozinhas Planejadas",
+        "branco",
+        "móveis planejados",
+        "design contemporâneo",
+        "cinza escuro",
+        "Sala de Estar",
+        "tons amadeirados",
+        "armários cinzas",
+        "área de café",
+        "marrom"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dhbrwkzo6k3",
+      "titulo": "Closet planejado",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Closet planejado, para cozinha, em tons de cinza, branco e preto.",
+      "descricao_comercial": "O conjunto de 12 imagens apresenta closet planejado por diferentes enquadramentos, com frentes de portas e gavetas lisas, superfície de cor cinza fosca, móvel de piso a teto com fechamento superior e divisão frontal em três partes verticais. A composição visual utiliza tons de cinza, branco e preto.",
+      "imagens": [
+        "instagram/DHBrWKZO6K3/01.jpg",
+        "instagram/DHBrWKZO6K3/02.jpg",
+        "instagram/DHBrWKZO6K3/03.jpg",
+        "instagram/DHBrWKZO6K3/04.jpg",
+        "instagram/DHBrWKZO6K3/05.jpg",
+        "instagram/DHBrWKZO6K3/06.jpg",
+        "instagram/DHBrWKZO6K3/07.jpg",
+        "instagram/DHBrWKZO6K3/08.jpg",
+        "instagram/DHBrWKZO6K3/09.jpg",
+        "instagram/DHBrWKZO6K3/10.jpg",
+        "instagram/DHBrWKZO6K3/11.jpg",
+        "instagram/DHBrWKZO6K3/12.jpg"
+      ],
+      "palavras_chave": [
+        "cinza",
+        "branco",
+        "Cozinha",
+        "preto",
+        "cozinha planejada",
+        "Cozinhas Planejadas",
+        "Sala de Estar",
+        "Closet",
+        "Armários",
+        "armários de cozinha",
+        "móveis sob medida",
+        "design contemporâneo"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dhbzfruuuwd",
+      "titulo": "Cozinha planejada em L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada em L, em tons de cinza claro, preto e amarelo.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada em l por diferentes enquadramentos, com rodapé escuro, frentes de armários lisas na cor cinza claro, iluminação embutida sob os armários superiores e disposição em l. A composição visual utiliza tons de cinza claro, preto e amarelo.",
+      "imagens": [
+        "instagram/DHbzfrUuuWD/01.jpg",
+        "instagram/DHbzfrUuuWD/02.jpg",
+        "instagram/DHbzfrUuuWD/03.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "cinza claro",
+        "preto",
+        "Cozinhas Planejadas",
+        "amarelo",
+        "cozinha planejada",
+        "cozinha cinza",
+        "design de interiores",
+        "armários em L",
+        "móveis sob medida",
+        "Cozinhas",
+        "Âmbar"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_diucrzaotwu",
+      "titulo": "Cozinha planejada com torre de cristaleira",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com torre de cristaleira, em tons de cinza, preto e branco.",
+      "descricao_comercial": "O conjunto de 2 imagens apresenta cozinha planejada com torre de cristaleira por diferentes enquadramentos, com frentes de armários lisas e foscas em tom cinza, iluminação linear vertical interna na cristaleira, bancada de cor escura com superfície reflexiva e revestimento de parede com padrão marmorizado branco com veios cinza. A composição visual utiliza tons de cinza, preto e branco.",
+      "imagens": [
+        "instagram/DIUcRZAOTwu/01.jpg",
+        "instagram/DIUcRZAOTwu/02.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "cinza",
+        "preto",
+        "branco",
+        "cozinha planejada",
+        "armários de cozinha",
+        "marcenaria",
+        "cristaleira",
+        "design de interiores",
+        "projeto de cozinha",
+        "bancada escura"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dj49lhgu8iy",
+      "titulo": "Conjunto de armários de cozinha planejados",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Conjunto de armários de cozinha planejados, em tons de cinza, preto e branco.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta conjunto de armários de cozinha planejados por diferentes enquadramentos, com frentes de portas e gavetas lisas, bancada com superfície escura e aspecto brilhante, puxadores embutidos em perfil e revestimento de parede texturizado com padrão repetitivo de folhas. A composição visual utiliza tons de cinza, preto e branco.",
+      "imagens": [
+        "instagram/DJ49lHgu8IY/01.jpg",
+        "instagram/DJ49lHgu8IY/02.jpg",
+        "instagram/DJ49lHgu8IY/03.jpg",
+        "instagram/DJ49lHgu8IY/04.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "cinza",
+        "preto",
+        "Cozinhas Planejadas",
+        "branco",
+        "bancada escura",
+        "cozinha planejada",
+        "armários de cozinha",
+        "móveis sob medida",
+        "Banheiro",
+        "armários cinzas",
+        "projeto de interiores"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dl7lnnyu86",
+      "titulo": "Cozinha planejada com bancada em L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com bancada em L, em tons de preto, cinza e bege claro.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com bancada em l por diferentes enquadramentos, com frentes de armário lisas, acabamento visual fosco nos armários, superfície de bancada escura e formato de cozinha em l. A composição visual utiliza tons de preto, cinza e bege claro.",
+      "imagens": [
+        "instagram/DL7lNnyu86-/01.jpg",
+        "instagram/DL7lNnyu86-/02.jpg",
+        "instagram/DL7lNnyu86-/03.jpg",
+        "instagram/DL7lNnyu86-/04.jpg"
+      ],
+      "palavras_chave": [
+        "preto",
+        "Área gourmet",
+        "Cozinha",
+        "cinza",
+        "cozinha planejada",
+        "Cozinhas Planejadas",
+        "bege claro",
+        "projeto de interiores",
+        "bancada",
+        "churrasqueira",
+        "armários de cozinha",
+        "design minimalista"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dlp9fxdu2wv",
+      "titulo": "Armário com nichos laterais e portas verticais",
+      "categoria": "Armários",
+      "ambiente": "Quarto",
+      "descricao_curta": "Armário com nichos laterais e portas verticais, para quarto, em tons de cinza, rosa claro e branco.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta armário com nichos laterais e portas verticais por diferentes enquadramentos, com acabamento visual liso em tom acinzentado, estante lateral com prateleiras abertas, repleto de brinquedos de pelúcia organizados nos nichos e posicionado rente à parede. A composição visual utiliza tons de cinza, rosa claro e branco.",
+      "imagens": [
+        "instagram/DLp9fxDu2wV/01.jpg",
+        "instagram/DLp9fxDu2wV/02.jpg",
+        "instagram/DLp9fxDu2wV/03.jpg",
+        "instagram/DLp9fxDu2wV/04.jpg",
+        "instagram/DLp9fxDu2wV/05.jpg"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "cinza",
+        "Armários",
+        "armário",
+        "quarto infantil",
+        "dormitório",
+        "nichos",
+        "móveis planejados",
+        "rosa claro",
+        "painel ripado",
+        "penteadeira",
+        "branco"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dnayugmtvtw",
+      "titulo": "Cozinha planejada em L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada em L, em tons de preto, branco e bege claro.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada em l por diferentes enquadramentos, com frentes de armário lisas, layout em l, acabamento monocromático claro nos móveis e rodapé escuro nos móveis inferiores. A composição visual utiliza tons de preto, branco e bege claro.",
+      "imagens": [
+        "instagram/DNayugmtVtW/01.jpg",
+        "instagram/DNayugmtVtW/02.jpg",
+        "instagram/DNayugmtVtW/03.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "preto",
+        "branco",
+        "Cozinhas Planejadas",
+        "bege claro",
+        "cozinha planejada",
+        "projeto de interiores",
+        "armários em L",
+        "minimalismo",
+        "marcenaria",
+        "Cozinhas",
+        "Bege acinzentado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dndjusluat9",
+      "titulo": "Cozinha planejada com armários modulares",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários modulares, em tons de preto, dourado e bege claro.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta cozinha planejada com armários modulares por diferentes enquadramentos, com disposição em l, frentes de armários com molduras em relevo, acabamento fosco ou acetinado bege e bancada de pedra com aspecto granulado escuro. A composição visual utiliza tons de preto, dourado e bege claro.",
+      "imagens": [
+        "instagram/DNDjUSLuaT9/01.jpg",
+        "instagram/DNDjUSLuaT9/02.jpg",
+        "instagram/DNDjUSLuaT9/03.jpg",
+        "instagram/DNDjUSLuaT9/04.jpg",
+        "instagram/DNDjUSLuaT9/05.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Preto",
+        "Dourado",
+        "Cozinhas Planejadas",
+        "cozinha planejada",
+        "design de interiores",
+        "puxadores dourados",
+        "bege claro",
+        "marcenaria",
+        "gabinete",
+        "Banheiro",
+        "Bege acinzentado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dnhd1dwvcf0",
+      "titulo": "Cozinha planejada",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada, em tons de preto, cinza e branco.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada por diferentes enquadramentos, com frentes de armários lisas, acabamento fosco nos armários, nicho aberto em armário superior e bancada em pedra escura. A composição visual utiliza tons de preto, cinza e branco.",
+      "imagens": [
+        "instagram/DNHD1dWvcF0/01.jpg",
+        "instagram/DNHD1dWvcF0/02.jpg",
+        "instagram/DNHD1dWvcF0/03.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinhas Planejadas",
+        "Cozinha",
+        "Preto",
+        "cozinha planejada",
+        "armários cinza",
+        "Cinza",
+        "Branco",
+        "design contemporâneo",
+        "bancada preta",
+        "revestimento marmorizado",
+        "projeto de interiores",
+        "Bege acinzentado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dnqsmdxo89c",
+      "titulo": "Cozinha planejada com armários superiores e inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários superiores e inferiores, em tons de branco, cinza mesclado e cinza.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta cozinha planejada com armários superiores e inferiores por diferentes enquadramentos, com frentes de portas e gavetas lisas, padrão de bancada com aspecto granulado cinza, ausência de puxadores externos aparentes e armários superiores com alinhamento horizontal contínuo. A composição visual utiliza tons de branco, cinza mesclado e cinza.",
+      "imagens": [
+        "instagram/DNqSMdxO89c/01.jpg",
+        "instagram/DNqSMdxO89c/02.jpg",
+        "instagram/DNqSMdxO89c/03.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "branco",
+        "cinza mesclado",
+        "cozinha planejada",
+        "bancada",
+        "minimalista",
+        "armários brancos",
+        "design minimalista",
+        "bancada de pedra",
+        "móveis sob medida",
+        "armários"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dnvxsiru1ja",
+      "titulo": "Guarda-roupa com portas deslizantes",
+      "categoria": "Armários",
+      "ambiente": "Quarto",
+      "descricao_curta": "Guarda-roupa com portas deslizantes, para quarto, em tons de fendi, branco e cinza quente.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta guarda-roupa com portas deslizantes por diferentes enquadramentos, com frentes lisas, quatro folhas de porta, perfis verticais finos entre as portas e acabamento de superfície fosca. A composição visual utiliza tons de fendi, branco e cinza quente.",
+      "imagens": [
+        "instagram/DNVXsIRu1jA/01.jpg",
+        "instagram/DNVXsIRu1jA/02.jpg",
+        "instagram/DNVXsIRu1jA/03.jpg",
+        "instagram/DNVXsIRu1jA/04.jpg",
+        "instagram/DNVXsIRu1jA/05.jpg"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "Armários",
+        "fendi",
+        "armário planejado",
+        "quarto planejado",
+        "mesa de cabeceira suspensa",
+        "armário",
+        "branco",
+        "organização",
+        "planejados",
+        "cinza quente",
+        "guarda-roupa"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dovolfzdpxv",
+      "titulo": "Cozinha planejada com armários superiores e inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários superiores e inferiores, em tons de preto, amadeirado claro e rosa queimado.",
+      "descricao_comercial": "O conjunto de 4 imagens apresenta cozinha planejada com armários superiores e inferiores por diferentes enquadramentos, com frentes de armários lisas na cor rosa queimado, detalhes internos e nichos com acabamento visual amadeirado, bancada com superfície escura e aspecto polido e disposição em l. A composição visual utiliza tons de preto, amadeirado claro e rosa queimado.",
+      "imagens": [
+        "instagram/DOvoLfZDpXV/01.jpg",
+        "instagram/DOvoLfZDpXV/02.jpg",
+        "instagram/DOvoLfZDpXV/03.jpg",
+        "instagram/DOvoLfZDpXV/04.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "preto",
+        "marcenaria",
+        "cozinha planejada",
+        "cozinha em L",
+        "Amadeirado claro",
+        "armários de cozinha",
+        "cozinha moderna",
+        "rosa queimado",
+        "amadeirado",
+        "planejados"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dpzqusjjswp",
+      "titulo": "Cozinha planejada",
+      "categoria": "Cozinhas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada, em tons de preto, amadeirado e laranja.",
+      "descricao_comercial": "O conjunto de 9 imagens apresenta cozinha planejada por diferentes enquadramentos, com frentes de armários lisas e foscas, acabamento visual amadeirado no teto, padrão marmorizado escuro com veios claros na parede e composição de cores escuras predominantes. A composição visual utiliza tons de preto, amadeirado e laranja.",
+      "imagens": [
+        "instagram/DPzQUSjjswp/01.jpg",
+        "instagram/DPzQUSjjswp/02.jpg",
+        "instagram/DPzQUSjjswp/03.jpg",
+        "instagram/DPzQUSjjswp/04.jpg",
+        "instagram/DPzQUSjjswp/05.jpg",
+        "instagram/DPzQUSjjswp/06.jpg",
+        "instagram/DPzQUSjjswp/07.jpg",
+        "instagram/DPzQUSjjswp/08.jpg",
+        "instagram/DPzQUSjjswp/09.jpg"
+      ],
+      "palavras_chave": [
+        "Preto",
+        "Cozinha",
+        "cozinha planejada",
+        "área gourmet",
+        "Cozinhas",
+        "design contemporâneo",
+        "Amadeirado",
+        "Design moderno",
+        "Laranja",
+        "churrasqueira",
+        "Cinza escuro",
+        "marcenaria"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dqztthzjjy3",
+      "titulo": "Projeto de quarto com painel e aparador",
+      "categoria": "Quartos",
+      "ambiente": "Quarto",
+      "descricao_curta": "Projeto de quarto com painel e aparador, em tons de branco, bege claro e off-white.",
+      "descricao_comercial": "O conjunto de 3 imagens apresenta projeto de quarto com painel e aparador por diferentes enquadramentos, com painel com detalhe ripado vertical, móvel suspenso com frentes de gaveta lisas, acabamento em tons neutros claros e painel de fundo com detalhe ripado vertical. A composição visual utiliza tons de branco, bege claro e off-white.",
+      "imagens": [
+        "instagram/DQZtTHzjjy3/01.jpg",
+        "instagram/DQZtTHzjjy3/02.jpg",
+        "instagram/DQZtTHzjjy3/03.jpg"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "painel ripado",
+        "espelho iluminado",
+        "quarto planejado",
+        "branco",
+        "Quartos",
+        "Bege claro",
+        "Off-white",
+        "aparador suspenso",
+        "guarda-roupa de correr",
+        "Painéis",
+        "bege"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dt_sabjdpev",
+      "titulo": "Cozinha planejada em formato L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada em formato L, em tons de cinza escuro, preto e branco.",
+      "descricao_comercial": "O conjunto de 6 imagens apresenta cozinha planejada em formato l por diferentes enquadramentos, com frentes de armário lisas, iluminação em tom quente sob os armários superiores, bancada em tom escuro e layout em formato l. A composição visual utiliza tons de cinza escuro, preto e branco.",
+      "imagens": [
+        "instagram/DT-saBjDpev/01.jpg",
+        "instagram/DT-saBjDpev/02.jpg",
+        "instagram/DT-saBjDpev/03.jpg",
+        "instagram/DT-saBjDpev/04.jpg",
+        "instagram/DT-saBjDpev/05.jpg",
+        "instagram/DT-saBjDpev/06.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "cinza escuro",
+        "Cozinhas Planejadas",
+        "preto",
+        "cozinha planejada",
+        "design de interiores",
+        "branco",
+        "âmbar",
+        "marcenaria",
+        "armário cinza",
+        "Cozinhas",
+        "cozinha contemporânea"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_du5_ft9jp2d",
+      "titulo": "Cozinha planejada com armários cinzas e bancada escura",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários cinzas e bancada escura, em tons de preto, cinza e branco.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta cozinha planejada com armários cinzas e bancada escura por diferentes enquadramentos, com frentes de armário lisas na cor cinza, ausência de puxadores externos visíveis, nicho aberto em armário superior e bancada de cor escura com padrão granulado. A composição visual utiliza tons de preto, cinza e branco.",
+      "imagens": [
+        "instagram/DU5-ft9jp2D/01.jpg",
+        "instagram/DU5-ft9jp2D/02.jpg",
+        "instagram/DU5-ft9jp2D/03.jpg",
+        "instagram/DU5-ft9jp2D/04.jpg",
+        "instagram/DU5-ft9jp2D/05.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "cinza",
+        "preto",
+        "Cozinhas Planejadas",
+        "branco",
+        "cozinha planejada",
+        "design contemporâneo",
+        "armários cinzas",
+        "iluminação embutida",
+        "planejados",
+        "marcenaria",
+        "projeto de cozinha"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dubahl6jptk",
+      "titulo": "Armário com nichos iluminados",
+      "categoria": "Quartos",
+      "ambiente": "Quarto",
+      "descricao_curta": "Armário com nichos iluminados, para quarto, em tons de branco, azul escuro e cinza.",
+      "descricao_comercial": "O conjunto de 6 imagens apresenta armário com nichos iluminados por diferentes enquadramentos, com armário com acabamento em tom claro, nichos com moldura em tom azul escuro, iluminação embutida no topo de cada nicho e porta convencional com acabamento visual amadeirado escuro. A composição visual utiliza tons de branco, azul escuro e cinza.",
+      "imagens": [
+        "instagram/DUBaHL6jptK/01.jpg",
+        "instagram/DUBaHL6jptK/02.jpg",
+        "instagram/DUBaHL6jptK/03.jpg",
+        "instagram/DUBaHL6jptK/04.jpg",
+        "instagram/DUBaHL6jptK/05.jpg",
+        "instagram/DUBaHL6jptK/06.jpg"
+      ],
+      "palavras_chave": [
+        "Quarto",
+        "branco",
+        "quarto infantil",
+        "azul escuro",
+        "Quartos",
+        "quarto planejado",
+        "cinza",
+        "nichos",
+        "azul marinho",
+        "cabeceira",
+        "painel ripado",
+        "Armários"
+      ],
+      "confidence": 1.0,
+      "needs_review": false
+    },
+    {
+      "id": "projeto_dugvczrkxxh",
+      "titulo": "Painel para TV com rack suspenso e nichos iluminados",
+      "categoria": "Painéis",
+      "ambiente": "Sala de estar",
+      "descricao_curta": "Painel para TV com rack suspenso e nichos iluminados, para sala de estar, em tons de marrom escuro, bege claro e âmbar.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta painel para tv com rack suspenso e nichos iluminados por diferentes enquadramentos, com acabamento visual amadeirado escuro em toda a extensão da parede, rack suspenso em tom claro com prateleiras abertas e frentes de gaveta, nichos dispostos simetricamente na parede lateral e iluminação difusa de tom quente no interior dos nichos. A composição visual utiliza tons de marrom escuro, bege claro e âmbar.",
+      "imagens": [
+        "instagram/DUGvcZrkXxH/01.jpg",
+        "instagram/DUGvcZrkXxH/02.jpg",
+        "instagram/DUGvcZrkXxH/03.jpg",
+        "instagram/DUGvcZrkXxH/04.jpg",
+        "instagram/DUGvcZrkXxH/05.jpg"
+      ],
+      "palavras_chave": [
+        "Sala de estar",
+        "Painéis",
+        "Marrom escuro",
+        "Bege claro",
+        "painel de tv",
+        "iluminação embutida",
+        "nichos",
+        "design contemporâneo",
+        "Âmbar",
+        "Laranja",
+        "rack suspenso",
+        "acabamento amadeirado"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dujrr0ddgyv",
+      "titulo": "Cozinha planejada com armários aéreos e inferiores",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada com armários aéreos e inferiores, em tons de branco, cinza claro e preto.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta cozinha planejada com armários aéreos e inferiores por diferentes enquadramentos, com frentes de armários lisas, ausência de puxadores externos aparentes, ausência de puxadores externos visíveis e acabamento monocromático fosco nos armários. A composição visual utiliza tons de branco, cinza claro e preto.",
+      "imagens": [
+        "instagram/DUJRr0DDgyv/01.jpg",
+        "instagram/DUJRr0DDgyv/02.jpg",
+        "instagram/DUJRr0DDgyv/03.jpg",
+        "instagram/DUJRr0DDgyv/04.jpg",
+        "instagram/DUJRr0DDgyv/05.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "branco",
+        "Cozinhas Planejadas",
+        "cinza claro",
+        "cozinha planejada",
+        "armários planejados",
+        "minimalismo",
+        "design contemporâneo",
+        "preto",
+        "design minimalista",
+        "armários de cozinha",
+        "bancada"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_duyvovhjtfq",
+      "titulo": "Cozinha planejada em L",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Cozinha planejada em L, em tons de preto, cinza e bege.",
+      "descricao_comercial": "O conjunto de 5 imagens apresenta cozinha planejada em l por diferentes enquadramentos, com frentes de armário lisas, configuração em l, acabamento monocromático cinza nas portas e bancada escura com padrão granulado. A composição visual utiliza tons de preto, cinza e bege.",
+      "imagens": [
+        "instagram/DUYVOvhjtFQ/01.jpg",
+        "instagram/DUYVOvhjtFQ/02.jpg",
+        "instagram/DUYVOvhjtFQ/03.jpg",
+        "instagram/DUYVOvhjtFQ/04.jpg",
+        "instagram/DUYVOvhjtFQ/05.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "Cozinhas Planejadas",
+        "preto",
+        "cinza",
+        "bege",
+        "design minimalista",
+        "bancada escura",
+        "planejados",
+        "cozinha planejada",
+        "Cinza claro",
+        "cozinha em L",
+        "armários"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    },
+    {
+      "id": "projeto_dww89vikc4o",
+      "titulo": "Painel de TV com rack suspenso",
+      "categoria": "Cozinhas Planejadas",
+      "ambiente": "Cozinha",
+      "descricao_curta": "Painel de TV com rack suspenso, para cozinha, em tons de preto, branco e amadeirado.",
+      "descricao_comercial": "O conjunto de 12 imagens apresenta painel de tv com rack suspenso por diferentes enquadramentos, com bancada de cor escura com aspecto polido, frentes de armário lisas, frentes de armário com molduras retangulares sutis e acabamento visual amadeirado em nichos e estruturas internas. A composição visual utiliza tons de preto, branco e amadeirado.",
+      "imagens": [
+        "instagram/DWW89Vikc4O/01.jpg",
+        "instagram/DWW89Vikc4O/02.jpg",
+        "instagram/DWW89Vikc4O/03.jpg",
+        "instagram/DWW89Vikc4O/04.jpg",
+        "instagram/DWW89Vikc4O/05.jpg",
+        "instagram/DWW89Vikc4O/06.jpg",
+        "instagram/DWW89Vikc4O/07.jpg",
+        "instagram/DWW89Vikc4O/08.jpg",
+        "instagram/DWW89Vikc4O/09.jpg",
+        "instagram/DWW89Vikc4O/10.jpg",
+        "instagram/DWW89Vikc4O/11.jpg",
+        "instagram/DWW89Vikc4O/12.jpg"
+      ],
+      "palavras_chave": [
+        "Cozinha",
+        "preto",
+        "branco",
+        "cozinha planejada",
+        "Sala de estar",
+        "Cozinhas Planejadas",
+        "amadeirado",
+        "design de interiores",
+        "móveis planejados",
+        "marcenaria",
+        "painel de tv",
+        "rack suspenso"
+      ],
+      "confidence": 1.0,
+      "needs_review": true
+    }
+  ]
+}
