@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gera uma prévia em um HTML (imagens embutidas), para aprovar antes de publicar.
-Os vídeos da vitrine vão ao lado, na pasta videos/.
+Os vídeos da vitrine e as fotos do orçamento vão ao lado, em videos/ e orcamento/.
 Uso: python3 fonte/previa.py saida.html   (precisa do Pillow)"""
 import base64, io, json, pathlib, re, shutil, subprocess, sys, tempfile
 from PIL import Image
@@ -16,10 +16,12 @@ with tempfile.TemporaryDirectory() as t:
     codigo = pathlib.Path(t, 'a.js').read_text(encoding='utf8')
 codigo = codigo.replace('/fineform-studio/sites/', SITE + 'sites/').replace('</script', '<\\/script')
 codigo = re.sub(r'(?:\w+\+)?[`"](?:\$\{\w+\})?(?:/fineform-studio/fineform/)?agenda-pet\.html[`"]', lambda m: '`' + SITE + 'fineform/agenda-pet.html`', codigo)
+codigo, trocas = re.subn(r'\w+\+([`"\'])orcamento/\1', '`orcamento/`', codigo)
+assert trocas == 1, 'caminho das fotos do orçamento'
 mapa = {}
 for f in sorted((R / 'fineform').rglob('*.webp')):
     rel = str(f.relative_to(R))
-    if re.search(r'fineform/0\d-', rel): continue
+    if re.search(r'fineform/(0\d-|orcamento/)', rel): continue
     b = f.read_bytes()
     if '/projetos/' in rel:
         im = Image.open(f).convert('RGB'); im.thumbnail((1100, 1100)); o = io.BytesIO(); im.save(o, 'webp', quality=66); b = o.getvalue()
@@ -35,3 +37,4 @@ pathlib.Path(sys.argv[1]).write_text(x, encoding='utf8')
 print(len(x) / 1e6, 'MB,', len(mapa), 'imagens')
 pasta = pathlib.Path(sys.argv[1]).parent / 'videos'; pasta.mkdir(exist_ok=True)
 for f in (R / 'fineform/cena').glob('*.mp4'): shutil.copy(f, pasta / f.name)
+shutil.copytree(R / 'fineform/orcamento', pasta.parent / 'orcamento', dirs_exist_ok=True)

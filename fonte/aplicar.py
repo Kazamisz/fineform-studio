@@ -19,7 +19,7 @@ def marca(b): return hashlib.sha256(b).hexdigest()[:8]
 
 for velho in (RAIZ / 'assets').glob('cena-*'): velho.unlink()
 with tempfile.TemporaryDirectory() as t:
-    subprocess.run([str(FONTE / 'node_modules/.bin/esbuild'), str(FONTE / 'cena/index.jsx'), '--bundle', '--minify', '--format=esm',
+    subprocess.run([str(FONTE / 'node_modules/.bin/esbuild'), str(FONTE / 'cena/index.jsx'), '--bundle', '--minify', '--format=esm', '--loader:.woff2=dataurl',
                     '--target=es2021,safari16', '--jsx-factory=h', '--jsx-fragment=React.Fragment', '--charset=utf8', f'--outfile={t}/cena.js'], check=True)
     js, css = pathlib.Path(t, 'cena.js').read_bytes(), pathlib.Path(t, 'cena.css').read_bytes()
 nome_js, nome_css = f'cena-{marca(js)}.js', f'cena-{marca(css)}.css'

@@ -2,15 +2,23 @@
 // formar ao lado e sai com a mensagem pronta. Preços e regras são os da oferta.
 import { React, h } from './react.js';
 import { Titulo } from './Titulo.jsx';
+import { Maquete } from './Maquete.jsx';
 
 const RAMOS = [
-  { nome: 'Barbearia', tem: 'uma barbearia', sua: 'Sua barbearia', cor: '#a8672f', itens: ['Corte', 'Barba', 'Corte e barba'] },
-  { nome: 'Pet shop', tem: 'um pet shop', sua: 'Seu pet shop', cor: '#0f7f78', itens: ['Banho', 'Tosa', 'Banho e tosa'] },
-  { nome: 'Academia', tem: 'uma academia', sua: 'Sua academia', cor: '#1f3fd0', itens: ['Musculação', 'Funcional', 'Dança'] },
-  { nome: 'Restaurante', tem: 'um restaurante', sua: 'Seu restaurante', cor: '#1d6b46', itens: ['Almoço', 'Porções', 'Bebidas'] },
-  { nome: 'Loja', tem: 'uma loja', sua: 'Sua loja', cor: '#b8286f', itens: ['Novidades', 'Mais pedidos', 'Coleções'] },
-  { nome: 'Clínica', tem: 'uma clínica', sua: 'Sua clínica', cor: '#24709e', itens: ['Consulta', 'Avaliação', 'Retorno'] },
-  { nome: 'Outro', tem: 'um negócio', sua: 'Seu negócio', cor: '#2563eb', itens: ['Serviço um', 'Serviço dois', 'Serviço três'] },
+  { id: 'barbearia', nome: 'Barbearia', tem: 'uma barbearia', sua: 'Sua barbearia', cor: '#a8672f', itens: ['Corte', 'Barba', 'Corte e barba'],
+    chamada: 'Cadeira pronta, navalha afiada.', apoio: 'Corte e barba com horário combinado.' },
+  { id: 'pet', nome: 'Pet shop', tem: 'um pet shop', sua: 'Seu pet shop', cor: '#0f7f78', itens: ['Banho', 'Tosa', 'Banho e tosa'],
+    chamada: 'Banho bom é banho sem susto.', apoio: 'Cuidado do nariz até a ponta do rabo.' },
+  { id: 'academia', nome: 'Academia', tem: 'uma academia', sua: 'Sua academia', cor: '#1f3fd0', itens: ['Musculação', 'Funcional', 'Dança'],
+    chamada: 'Comece com o que você aguenta hoje.', apoio: 'Venha conhecer o espaço antes de treinar.' },
+  { id: 'restaurante', nome: 'Restaurante', tem: 'um restaurante', sua: 'Seu restaurante', cor: '#1d6b46', itens: ['Almoço', 'Porções', 'Bebidas'],
+    chamada: 'A mesa já está posta.', apoio: 'Veja o cardápio e chame a gente.' },
+  { id: 'loja', nome: 'Loja', tem: 'uma loja', sua: 'Sua loja', cor: '#b8286f', itens: ['Novidades', 'Mais pedidos', 'Coleções'],
+    chamada: 'Vista o que combina com você.', apoio: 'Escolha a peça e pergunte pelo tamanho.' },
+  { id: 'clinica', nome: 'Clínica', tem: 'uma clínica', sua: 'Sua clínica', cor: '#24709e', itens: ['Consulta', 'Avaliação', 'Retorno'],
+    chamada: 'Cuidado começa ouvindo você.', apoio: 'Conheça o atendimento e peça um horário.' },
+  { id: 'outro', nome: 'Outro', tem: 'um negócio', sua: 'Seu negócio', cor: '#2563eb', itens: ['Serviço um', 'Serviço dois', 'Serviço três'],
+    chamada: 'O que você faz, bem explicado.', apoio: 'Seu cliente entende e entra em contato.' },
 ];
 const PARTES = [
   { id: 'servicos', nome: 'Serviços', diz: 'mostre meus serviços' },
@@ -29,10 +37,6 @@ function escreve(ramo, partes, plano, gostei) {
     `Tenho ${ramo.tem} e quero um site${pede.length ? ' que ' + lista(pede) : ''}.`,
     plano && 'Também quero a hospedagem com manutenção.', 'Podemos conversar sobre o orçamento?'].filter(Boolean).join(' ');
 }
-
-const Parte = ({ mostra, className, children }) => (
-  <div className="maquete__parte" data-mostra={mostra || undefined}><div><div className={className}>{children}</div></div></div>
-);
 
 export function Orcamento({ interestedIn, zap, direct, icone }) {
   const [r, mudaRamo] = React.useState(0);
@@ -86,20 +90,7 @@ export function Orcamento({ interestedIn, zap, direct, icone }) {
         </div>
 
         <div className="orcamento__lado">
-          <div className="maquete" aria-hidden="true">
-            <div className="maquete__capa">
-              <span className="maquete__menu"><i /><i /><i /></span>
-              {RAMOS.map((x, i) => <strong key={x.nome} className="font-display" data-vez={i === r || undefined}>{x.sua}</strong>)}
-              <Parte mostra={tem('textos')} className="maquete__textos"><i /><i /></Parte>
-            </div>
-            <Parte mostra={tem('servicos')} className="maquete__servicos">{ramo.itens.map((x, i) => <span key={i}>{x}</span>)}</Parte>
-            <Parte mostra={tem('catalogo')} className="maquete__catalogo"><i /><i /><i /><i /></Parte>
-            <Parte mostra={tem('agenda')} className="maquete__agenda">{[...Array(14)].map((_, i) => <i key={i} data-on={i === 9 || undefined} />)}</Parte>
-            <Parte mostra={tem('mapa')} className="maquete__mapa">
-              <svg viewBox="0 0 300 74" preserveAspectRatio="xMidYMid slice"><path d="M-5 52 90 30 190 46 310 12M60-5 84 80M150-5 138 80M236-5 250 80" /><circle cx="143" cy="38" r="8" /></svg>
-            </Parte>
-            <Parte mostra={tem('zap')} className="maquete__zap"><span><svg viewBox="0 0 24 24"><path d={icone} /></svg>Chamar no WhatsApp</span></Parte>
-          </div>
+          <Maquete ramos={RAMOS} r={r} partes={partes} icone={icone} />
           <div className="orcamento__preco" aria-live="polite" aria-atomic="true">
             <span className="sr-only">A partir de R$ {maior ? 500 : 250}{plano ? ', mais R$ 50 por mês' : ''}.</span>
             <div aria-hidden="true">
