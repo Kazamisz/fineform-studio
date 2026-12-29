@@ -408,3 +408,6 @@ footer:has(.assinatura) { overflow-x: clip; }
 .project-tile:has(img[src*='/pink-belly/'], img[src*='/vaidosa/']) { --brilho: #e14c92; }
 .project-tile:has(img[src*='/forbs/']) { --brilho: #a35cf5; }
 .project-tile:has(img[src*='/cedro/']) { --brilho: #d99a4e; }
+
+/* O cursor da página é o personalizado: nenhum botão das cenas traz o original de volta. */
+html.custom-cursor-active.custom-cursor-active, html.custom-cursor-active.custom-cursor-active * { cursor: none; }

@@ -4,7 +4,7 @@
 import { React, h } from './react.js';
 import { gsap } from './gsap.js';
 import { rola } from './rolagem.js';
-import { BASE, limita, trecho, usaCalma, usaMidia } from './util.js';
+import { BASE, limita, usaCalma, usaMidia } from './util.js';
 
 const SITES = '/fineform-studio/sites/';
 const LISTA = [
@@ -40,6 +40,7 @@ export function Vitrine() {
     const fio = q('.vitrine__fio i');
     const telas = q('.vitrine__telas').map((g) => [...g.children].map((f) => ({ f, filme: f.querySelector('video'), sombra: f.lastElementChild })));
     const est = { p: 0 };
+    const pos = telas.map(() => ({ v: 0 })); // onde cada tela está: 0 = primeiro projeto, 1 = segundo...
     let atual = 0, naTela = false, ritmo = 1;
     const toca = (filme, ve) => {
       if (!filme?.src) return;
@@ -48,15 +49,11 @@ export function Vitrine() {
       if (!ve && filme.currentTime > 0) filme.currentTime = 0;
     };
     const pinta = () => {
-      const p = est.p;
-      const i = limita(Math.floor(p + 0.16), 0, N - 1);
-      if (i !== atual) { atual = i; mudaAtivo(i); }
       telas.forEach((folhas, g) => {
-        // O celular vem um instante depois do computador, para os dois não andarem colados.
-        const q = p - g * 0.02;
+        const { v } = pos[g];
         folhas.forEach(({ f, filme, sombra }, k) => {
-          const entra = k === 0 ? 1 : trecho(q, k - 0.34, k + 0.02);
-          const sai = k === N - 1 ? 0 : trecho(q, k + 0.66, k + 1.02);
+          const entra = k === 0 ? 1 : limita(v - k + 1);
+          const sai = k === N - 1 ? 0 : limita(v - k);
           const ve = entra > 0 && sai < 1;
           f.style.visibility = ve ? 'visible' : 'hidden';
           toca(filme, ve);
@@ -65,8 +62,20 @@ export function Vitrine() {
           sombra.style.opacity = sai * 0.55;
         });
       });
-      fio.forEach((f, k) => { f.style.transform = `scaleX(${limita(p - k)})`; });
     };
+    // A rolagem só decide qual projeto é a vez. A troca é uma animação própria, que
+    // começa e termina sozinha: nunca fica parada no meio, mesmo se a pessoa parar de rolar.
+    const escolhe = (p) => {
+      const i = limita(p >= atual ? Math.floor(p) : Math.floor(p + 0.06), 0, N - 1);
+      if (i === atual) return;
+      atual = i;
+      mudaAtivo(i);
+      pos.forEach((o, g) => {
+        const andando = Math.abs(o.v - Math.round(o.v)) > 0.001;
+        gsap.to(o, { v: i, duration: 1.15, delay: g * 0.07, ease: andando ? 'power2.out' : 'power2.inOut', overwrite: true, onUpdate: pinta });
+      });
+    };
+    const barras = () => fio.forEach((f, k) => { f.style.transform = `scaleX(${limita(est.p - k)})`; });
     const io = new IntersectionObserver(([e]) => { naTela = e.isIntersecting; pinta(); }, { rootMargin: '10%' });
     io.observe(el);
     // Quem rola mais rápido vê o site passar mais rápido, sem solavanco.
@@ -79,16 +88,16 @@ export function Vitrine() {
     };
     gsap.ticker.add(acelera);
     aoCarregar.current = pinta;
-    const a = gsap.to(est, { p: N, ease: 'none', onUpdate: pinta, scrollTrigger: { trigger: el, start: 'top 64px', end: 'bottom bottom', scrub: 1 } });
+    const a = gsap.to(est, { p: N, ease: 'none', onUpdate: barras, scrollTrigger: { trigger: el, start: 'top 64px', end: 'bottom bottom', scrub: 1, onUpdate: (t) => escolhe(t.progress * N), onRefresh: (t) => escolhe(t.progress * N) } });
     st.current = a.scrollTrigger;
     pinta();
-    return () => { st.current = null; aoCarregar.current = null; io.disconnect(); gsap.ticker.remove(acelera); a.scrollTrigger.kill(); a.kill(); };
+    return () => { st.current = null; aoCarregar.current = null; io.disconnect(); gsap.ticker.remove(acelera); a.scrollTrigger.kill(); a.kill(); gsap.killTweensOf(pos); };
   }, [calma]);
 
   const vai = (i) => {
     if (!st.current) return mudaAtivo(i);
     const { start, end } = st.current;
-    rola(start + ((i + 0.04) / N) * (end - start));
+    rola(start + ((i + 0.25) / N) * (end - start));
   };
   const s = LISTA[ativo];
 
