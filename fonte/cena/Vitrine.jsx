@@ -11,7 +11,7 @@ const LISTA = [
   { id: 'bacia', ramo: 'um pet shop', nome: 'Bacia', faz: 'O dono escolhe banho, tosa ou escovação, e o pedido segue pronto para o WhatsApp.', nota: 'Demonstração', cor: '#3f8cff' },
   { id: 'bola-7', ramo: 'um restaurante', nome: 'Restaurante Bola 7', faz: 'O cardápio fica à mão no celular e a reserva de mesa vai pelo WhatsApp.', nota: 'Reservas', cor: '#3fae7c' },
   { id: 'arranque', ramo: 'uma academia', nome: 'Arranque Academia', faz: 'Quem nunca treinou encontra a modalidade e pede uma visita.', nota: 'Demonstração', cor: '#ffc31a' },
-  { id: 'pink-belly', ramo: 'uma loja de roupas', nome: 'Pink Belly Store', faz: 'As coleções viram um catálogo com fotos, e a página mostra como chegar à loja.', nota: 'Catálogo', cor: '#f0559b' },
+  { id: 'vaidosa', ramo: 'uma loja de roupas', nome: 'Vaidosa Plus Size', faz: 'O cliente busca a peça por categoria, vê as fotos e chama a loja no WhatsApp.', nota: 'Catálogo', cor: '#d6407f' },
   { id: 'forbs', ramo: 'uma marcenaria', nome: 'Forbs Móveis Planejados', faz: 'Os ambientes aparecem por tipo, perto do pedido de orçamento.', nota: 'Institucional', cor: '#a35cf5' },
 ];
 const N = LISTA.length;
