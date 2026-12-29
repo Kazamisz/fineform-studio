@@ -13,7 +13,7 @@ import hashlib, pathlib, re, subprocess, tempfile
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 FONTE = RAIZ / 'fonte'
-BASE_JS = RAIZ / 'assets/index-94afd3f4.js'
+BASE_JS = RAIZ / 'assets/index-b861630a.js'
 
 def marca(b): return hashlib.sha256(b).hexdigest()[:8]
 
