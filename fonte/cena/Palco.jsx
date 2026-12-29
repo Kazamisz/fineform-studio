@@ -3,6 +3,7 @@ import { React, h } from './react.js';
 import { gsap, ScrollTrigger } from './gsap.js';
 import { BASE, carrega, enquantoVisivel, limita, suave, trecho, usaCalma } from './util.js';
 import { Malha, cores } from './malha.js';
+import { abertura } from './abertura.js';
 
 const SOBRA = 70;
 const FOTO = BASE + 'cena/forbs-pc-1.webp';
@@ -42,13 +43,16 @@ export function Palco({ onOpen }) {
         });
       };
       monta();
+      // A introdução pergunta onde a logo mora para pousar exatamente em cima.
+      abertura.alvo = () => { const r = el.getBoundingClientRect(), a = malha.area; return a && { x: r.left + a.x, y: r.top + a.y, w: a.w, h: a.h }; };
       ro = new ResizeObserver(monta);
       ro.observe(el);
       soltaMouse = malha.ouveMouse(secao);
       para = enquantoVisivel(el, (t) => {
-        if (!inicio) inicio = t;
+        if (abertura.ativa && !abertura.pousou) inicio = 0;
+        else if (!inicio) inicio = abertura.pousou ? t - 1700 : t;
         const p = est.p;
-        malha.pinta({ p: limita((p - 0.04) / 0.72), entrada: suave(Math.min(1, (t - inicio) / 1700)), t, ...cores(), alfa: 1 - trecho(p, 0.76, 0.96) });
+        malha.pinta({ p: limita((p - 0.04) / 0.72), entrada: inicio ? suave(Math.min(1, (t - inicio) / 1700)) : 0, t, ...cores(), alfa: 1 - trecho(p, 0.76, 0.96) });
         janela.current.style.opacity = trecho(p, 0.36, 0.74);
         foto.current.style.opacity = trecho(p, 0.64, 0.9);
         if (p > 0.7 !== estava) { estava = p > 0.7; mudaPronto(estava); }
@@ -61,7 +65,7 @@ export function Palco({ onOpen }) {
     mm.add('(min-width:1024px) and (min-height:640px)', () => anima({ trigger: secao, start: 'top 64px', end: 'bottom bottom' }));
     mm.add('not all and (min-width:1024px) and (min-height:640px)', () => anima({ trigger: el, start: () => (innerWidth < 1024 ? 'clamp(center 80%)' : 'clamp(top 30%)'), end: () => (innerWidth < 1024 ? 'center 34%' : 'bottom 50%') }));
 
-    return () => { vivo = false; mm.revert(); ro?.disconnect(); para(); soltaMouse(); };
+    return () => { vivo = false; abertura.alvo = null; mm.revert(); ro?.disconnect(); para(); soltaMouse(); };
   }, [calma]);
 
   return (

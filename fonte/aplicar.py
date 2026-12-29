@@ -4,12 +4,12 @@
 O repositório guarda só o JavaScript montado do portfólio. Este script:
   1. junta os arquivos de fonte/cena em assets/cena-*.js e assets/cena-*.css (esbuild);
   2. parte do index-*.js original (BASE_JS) e troca os trechos que a cena substitui;
-  3. aponta o index.html para os arquivos novos.
+  3. aponta o index.html para os arquivos novos e coloca nele a introdução (abertura.html).
 
 Uso (na raiz do repositório):
   cd fonte && npm install && cd .. && python3 fonte/aplicar.py
 """
-import hashlib, pathlib, re, subprocess, tempfile
+import base64, hashlib, pathlib, re, subprocess, tempfile
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 FONTE = RAIZ / 'fonte'
@@ -69,6 +69,11 @@ antigo = re.search(r'assets/(index-[\w-]+\.js)', x)[1]
 x = x.replace(antigo, nome)
 x = re.sub(r'\n *<link rel="(?:stylesheet|modulepreload)" crossorigin href="/fineform-studio/assets/cena-[^>]+>', '', x)
 x = x.replace('\n  </head>', f'\n    <link rel="modulepreload" crossorigin href="/fineform-studio/assets/{nome_js}">\n    <link rel="stylesheet" crossorigin href="/fineform-studio/assets/{nome_css}">\n  </head>')
+# Introdução: vai direto no HTML, para o fundo dela ser a primeira coisa pintada.
+x = re.sub(r'\n *<!-- Introdução .*?<!-- fim da introdução -->', '', x, flags=re.S)
+mono = 'data:image/webp;base64,' + base64.b64encode((RAIZ / 'fineform/cena/monograma-liso.webp').read_bytes()).decode()
+x = x.replace('\n    <div id="root">', '\n' + (FONTE / 'abertura.html').read_text(encoding='utf8').rstrip().replace('url(MONOGRAMA)', 'var(--mono)').replace('#abertura { --f', '#abertura { --mono: url(' + mono + '); --f', 1) + '\n    <div id="root">')
+assert 'id="abertura"' in x
 (RAIZ / 'index.html').write_text(x, encoding='utf8')
 if antigo not in (nome, BASE_JS.name) and (RAIZ / 'assets' / antigo).exists(): (RAIZ / 'assets' / antigo).unlink()
 print(nome, nome_js, len(js), nome_css, len(css))

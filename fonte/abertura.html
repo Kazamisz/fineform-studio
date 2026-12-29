@@ -1,0 +1,23 @@
+    <!-- Introdução (fonte/abertura.html e fonte/cena/abertura.js) -->
+    <style>
+      #abertura { --f: #f4f5f8; --t: #141418; position: fixed; inset: 0; z-index: 9999; overflow: hidden; touch-action: none; animation: ab-fim 0s 9s forwards; }
+      .dark #abertura { --f: #09090b; --t: #f6f6f8; }
+      #abertura > * { position: absolute; left: 0; top: 0; }
+      .ab-a, .ab-b { width: 100%; height: 100%; background: var(--f); }
+      .ab-a { clip-path: polygon(0 0, 62.2% 0, 38.2% 100%, 0 100%); }
+      .ab-b { clip-path: polygon(61.8% 0, 100% 0, 100% 100%, 37.8% 100%); }
+      .ab-corte { width: 100%; height: 100%; clip-path: inset(0 0 100% 0); }
+      .ab-corte line { stroke: #3b82f6; stroke-width: 2.5; vector-effect: non-scaling-stroke; filter: drop-shadow(0 0 8px #3b82f6); }
+      .ab-logo { opacity: var(--pronta, 0); transform-origin: 0 0; background: linear-gradient(100deg, var(--t) 38%, #2f74f6 48%, #6aa2ff 50%, #2f74f6 52%, var(--t) 62%) 115% 0 / 300% 100%; -webkit-mask: url(MONOGRAMA) 0 0 / 100% 100%; mask: url(MONOGRAMA) 0 0 / 100% 100%; will-change: transform; }
+      .ab-nome { width: 100%; text-align: center; font: 400 clamp(2.6rem, 6vw, 4rem)/1.1 'Germania One', serif; color: var(--t); white-space: nowrap; }
+      .ab-nome span { display: inline-block; overflow: hidden; vertical-align: bottom; }
+      .ab-nome b { display: block; font-weight: 400; transform: translateY(115%); }
+      .ab-frase { width: 100%; text-align: center; font: 500 .98rem/1.5 'Plus Jakarta Sans', system-ui, sans-serif; color: var(--t); opacity: 0; }
+      html.custom-cursor-active #abertura { cursor: none; }
+      @keyframes ab-fim { to { visibility: hidden; } }
+      @media (prefers-reduced-motion: reduce) { #abertura { display: none; } }
+    </style>
+    <noscript><style>#abertura { display: none; }</style></noscript>
+    <div id="abertura" aria-hidden="true"><i class="ab-a"></i><i class="ab-b"></i><svg class="ab-corte" viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="62" y1="0" x2="38" y2="100" /></svg><i class="ab-logo"></i><div class="ab-nome"></div><div class="ab-frase">Criação de sites para negócios locais</div></div>
+    <script>for (const n of ['wheel', 'touchmove']) document.getElementById('abertura').addEventListener(n, (e) => e.preventDefault(), { passive: false });</script>
+    <!-- fim da introdução -->

@@ -18,6 +18,9 @@ export function ligaRolagem() {
   calma.addEventListener('change', liga);
 }
 
+export const trava = () => lenis?.stop();
+export const solta = () => lenis?.start();
+
 /** Leva até um elemento ou posição. */
 export function rola(alvo, seco) {
   if (lenis && !seco) {

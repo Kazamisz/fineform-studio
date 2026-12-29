@@ -21,7 +21,7 @@ export function Vitrine() {
   const [ativo, mudaAtivo] = React.useState(0);
   const calma = usaCalma();
   // No celular o computador é só um fundo: ali fica a imagem parada, sem gastar vídeo.
-  const largo = usaMidia('(min-width: 1024px)');
+  const largo = usaMidia('(min-width: 640px)');
   const st = React.useRef(null);
   const aoCarregar = React.useRef(null);
   // Os vídeos só baixam quando precisam: o primeiro ao chegar perto e, depois, sempre uma adiante.
@@ -40,7 +40,7 @@ export function Vitrine() {
     const el = raiz.current;
     const q = gsap.utils.selector(el);
     const fio = q('.vitrine__fio i');
-    const telas = q('.vitrine__telas').map((g) => [...g.children].map((f) => ({ f, filme: f.querySelector('video'), sombra: f.lastElementChild })));
+    const telas = q('.vitrine__telas').map((g) => [...g.children].map((f) => ({ f, get filme() { return f.querySelector('video'); }, sombra: f.lastElementChild })));
     const est = { p: 0 };
     const pos = telas.map(() => ({ v: 0 })); // onde cada tela está: 0 = primeiro projeto, 1 = segundo...
     let atual = 0, naTela = false, ritmo = 1;
@@ -81,8 +81,11 @@ export function Vitrine() {
     const io = new IntersectionObserver(([e]) => { naTela = e.isIntersecting; pinta(); }, { rootMargin: '10%' });
     io.observe(el);
     // Quem rola mais rápido vê o site passar mais rápido, sem solavanco.
+    let quadros = 0;
     const acelera = () => {
       if (!naTela || !st.current) return;
+      // De tempos em tempos confere os vídeos: se o navegador pausou algum, ele volta a tocar.
+      if (++quadros % 20 === 0) pinta();
       const quer = limita(1 + Math.abs(st.current.getVelocity()) / 900, 1, 2.6);
       ritmo += (quer - ritmo) * 0.05;
       const r = Math.round(ritmo * 10) / 10;
