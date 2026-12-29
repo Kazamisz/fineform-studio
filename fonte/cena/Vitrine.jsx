@@ -32,6 +32,8 @@ export function Vitrine() {
     return () => io.disconnect();
   }, []);
   React.useEffect(() => { mudaPerto((v) => (v < 0 ? v : Math.max(v, ativo + 1))); }, [ativo]);
+  // Quando um vídeo novo entra na página, confere se já é hora de tocar.
+  React.useEffect(() => { aoCarregar.current?.(); }, [perto, largo]);
 
   React.useEffect(() => {
     if (calma) return;
