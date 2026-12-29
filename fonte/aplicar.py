@@ -47,13 +47,17 @@ troca('(0,H.jsx)(K,{projects:p', '(0,H.jsx)(Cena.Vitrine,{}),(0,H.jsx)(K,{projec
 troca('(0,H.jsx)(X,{}),', '(0,H.jsx)(Cena.Processo,{etapas:Y}),(0,H.jsx)(Cena.Perguntas,{}),')
 
 # Títulos que entram em foco.
-for t in ('Sites para negócios de diferentes segmentos.', 'Como seria o site do seu negócio?'):
+for t in ('Sites para negócios de diferentes segmentos.',):
     s, n = re.subn(r'\(0,H\.jsx\)\(`h2`,(\{className:`[^`]*`,children:`' + re.escape(t) + '`)', r'(0,H.jsx)(Cena.Titulo,\1', s)
     assert n == 1, t
 
+# Navegação com a rolagem macia e orçamento interativo.
+troca('t.scrollIntoView({behavior:n?`instant`:`smooth`,block:`start`})', 'Cena.rola(t,n)')
+icone = re.search(r'd:`(M17\.472[^`]+)`', s)[1]
+troca('(0,H.jsx)(Bu,{interestedIn:', '(0,H.jsx)(Cena.Orcamento,{zap:zapFineform,direct:zu,icone:`%s`,interestedIn:' % icone)
+
 # Rodapé e botão flutuante.
 troca('(0,H.jsxs)(`div`,{className:`footer-base', '(0,H.jsx)(Cena.Assinatura,{}),(0,H.jsxs)(`div`,{className:`footer-base')
-icone = re.search(r'd:`(M17\.472[^`]+)`', s)[1]
 msg = 'Oi, Cauan! Vi o portfólio da Fineform e gostaria de um orçamento para o site do meu negócio. Como podemos começar?'
 troca('s&&(0,H.jsx)(ed,{project:s', '(0,H.jsx)(Cena.ZapFlutuante,{icone:`%s`,href:zapFineform+`?text=`+encodeURIComponent(`%s`)}),s&&(0,H.jsx)(ed,{project:s' % (icone, msg))
 

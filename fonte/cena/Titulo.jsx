@@ -10,8 +10,8 @@ export function Titulo({ children, className, as = 'h2' }) {
     if (calma) return;
     const a = gsap.fromTo(ref.current.querySelectorAll('.foco'),
       { opacity: 0.08, filter: 'blur(12px)', y: 14 },
-      { opacity: 1, filter: 'blur(0px)', y: 0, stagger: 0.12, duration: 0.5, ease: 'power2.out',
-        scrollTrigger: { trigger: ref.current, start: 'top 92%', end: 'top 58%', scrub: 0.4 } });
+      { opacity: 1, filter: 'blur(0px)', y: 0, stagger: 0.12, duration: 0.9, ease: 'power2.out',
+        scrollTrigger: { trigger: ref.current, start: 'top 92%', end: 'top 52%', scrub: 1.1 } });
     return () => { a.scrollTrigger?.kill(); a.revert(); };
   }, [calma]);
   const texto = String(children);

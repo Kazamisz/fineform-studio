@@ -1,4 +1,4 @@
-// Rodapé: o nome da Fineform nos mesmos quadradinhos da abertura.
+// Rodapé: o nome da Fineform com a mesma luz azul da logo na abertura.
 import { React, h } from './react.js';
 import { gsap } from './gsap.js';
 import { enquantoVisivel, usaCalma } from './util.js';
@@ -18,7 +18,7 @@ export function Assinatura() {
         const w = cv.clientWidth, a = cv.clientHeight;
         malha.mede(w, a);
         malha.prepara({
-          area: { x: 0, y: 0, w, h: a }, passo: Math.max(2.6, w / 330),
+          area: { x: 0, y: 0, w, h: a },
           desenha: (x, cw, ch) => {
             x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'alphabetic';
             x.font = '100px "Germania One"';
@@ -37,7 +37,7 @@ export function Assinatura() {
       limpa.push(() => ro.disconnect());
       if (calma) return;
       limpa.push(malha.ouveMouse(cv), enquantoVisivel(cv, (t) => malha.pinta({ entrada: est.p, t, ...cores() })));
-      const a = gsap.to(est, { p: 1, ease: 'none', scrollTrigger: { trigger: cv, start: 'top 100%', end: 'bottom 98%', scrub: 0.6 } });
+      const a = gsap.to(est, { p: 1, ease: 'none', scrollTrigger: { trigger: cv, start: 'top 100%', end: 'bottom 98%', scrub: 1.2 } });
       limpa.push(() => { a.scrollTrigger?.kill(); a.kill(); });
     });
     return () => { vivo = false; limpa.forEach((f) => f()); };

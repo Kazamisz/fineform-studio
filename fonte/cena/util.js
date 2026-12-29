@@ -2,7 +2,7 @@ import { React } from './react.js';
 
 export const BASE = '/fineform-studio/fineform/';
 export const limita = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-export const suave = (t) => t * t * (3 - 2 * t);
+export const suave = (t) => t * t * t * (t * (t * 6 - 15) + 10);
 /** Leva v do intervalo [a,b] para 0..1, com suavização. */
 export const trecho = (v, a, b) => suave(limita((v - a) / (b - a)));
 
@@ -37,3 +37,10 @@ export const carrega = (src) => new Promise((ok, erro) => {
   i.onerror = erro;
   i.src = src;
 });
+
+/** Revela de baixo para cima com a borda esfumada, sem linha de corte. r: 0..1 */
+export function esfuma(el, r, borda = 34) {
+  const m = r >= 1 ? 'none' : `linear-gradient(to top, #000 ${r * (100 + borda) - borda}%, transparent ${r * (100 + borda)}%)`;
+  el.style.webkitMaskImage = m;
+  el.style.maskImage = m;
+}
