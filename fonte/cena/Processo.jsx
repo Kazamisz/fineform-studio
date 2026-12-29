@@ -83,7 +83,8 @@ export function Processo({ etapas }) {
             </div>
           </div>
 
-          <figure className="processo__cena" aria-label="Exemplo: uma conversa sobre uma barbearia se transforma na página da Cedro Barbearia.">
+          <figure className="processo__cena" data-noar={ativo === etapas.length - 1 || calma || undefined} aria-label="Exemplo: uma conversa sobre uma barbearia se transforma na página da Cedro Barbearia.">
+            <span className="processo__brilho" aria-hidden="true" />
             <div className="janela">
               <div className="janela__barra"><i /><i /><i />
                 <span>Cedro Barbearia</span>

@@ -316,3 +316,13 @@ html.lenis, html.lenis body { height: auto; }
 /* Orçamento: a página montada acompanha enquanto as escolhas passam. */
 @media (min-width: 1024px) { .orcamento__lado { position: sticky; top: 88px; align-self: start; } }
 @media (min-width: 1600px) and (min-height: 860px) { .vitrine__miolo { max-width: 1480px; } .vitrine__titulo { font-size: 2.7rem; } }
+
+/* Processo: luz leve em volta do card. Azul durante a criação, âmbar da Cedro quando o site fica no ar. */
+@property --brilho { syntax: '<color>'; inherits: true; initial-value: #3b82f6; }
+.processo__cena { --brilho: #3b82f6; position: relative; isolation: isolate; transition: --brilho 1.6s ease; }
+.processo__cena[data-noar] { --brilho: #d99a4e; }
+.processo__cena > .janela { box-shadow: 0 0 0 1px color-mix(in srgb, var(--brilho) 45%, var(--c-linha)), var(--c-sombra); }
+.processo__brilho { position: absolute; z-index: -1; inset: 0; aspect-ratio: 1.52; border-radius: 14px; pointer-events: none; opacity: .5; box-shadow: 0 0 22px color-mix(in srgb, var(--brilho) 55%, transparent), 0 0 90px 6px color-mix(in srgb, var(--brilho) 50%, transparent); animation: respira 5s ease-in-out infinite alternate; }
+.dark .processo__brilho { opacity: .7; }
+@keyframes respira { to { opacity: .4; } }
+@media (prefers-reduced-motion: reduce) { .processo__brilho { animation: none; } .processo__cena { transition: none; } }
