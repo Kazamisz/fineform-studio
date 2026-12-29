@@ -1,0 +1,1 @@
+{ "private": true, "description": "Cenas animadas do portfólio da Fineform", "dependencies": { "gsap": "3.15.1" }, "devDependencies": { "esbuild": "0.28.2" } }
