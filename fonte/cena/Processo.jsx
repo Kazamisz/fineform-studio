@@ -100,7 +100,6 @@ export function Processo({ etapas }) {
                 <img className="cena__foto" src={BASE + 'cena/cedro-pc-2.webp'} alt="" decoding="async" />
               </div>
             </div>
-            <figcaption>Conversa de exemplo. A Cedro é uma barbearia fictícia do portfólio.</figcaption>
           </figure>
         </div>
       </div>

@@ -17,5 +17,5 @@ export function Titulo({ children, className, as = 'h2' }) {
   const texto = String(children);
   const p = texto.split(' ');
   return h(as, { ref, className }, <span className="sr-only">{texto}</span>,
-    <span aria-hidden="true">{p.map((x, i) => <React.Fragment key={i}><span className="foco">{x}</span>{i < p.length - 1 ? ' ' : ''}</React.Fragment>)}</span>);
+    <span aria-hidden="true">{p.map((x, i) => <React.Fragment key={i}><span className="foco" style={{ '--i': i }}>{x}</span>{i < p.length - 1 ? ' ' : ''}</React.Fragment>)}</span>);
 }

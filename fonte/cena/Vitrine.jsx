@@ -1,8 +1,9 @@
 // Vitrine: a janela fica presa e a rolagem troca de site. Cada site aparece em movimento,
 // com as animações originais, em um vídeo leve e sem controles (gravado por fonte/gravar.js).
-// Rolar a página adianta o vídeo; só o site que está na tela toca.
+// Quando o vídeo termina, a página rola sozinha até o próximo projeto. Rolar também troca,
+// a qualquer hora, e adianta o vídeo; só o site que está na tela toca.
 import { React, h } from './react.js';
-import { gsap } from './gsap.js';
+import { gsap, ScrollTrigger } from './gsap.js';
 import { rola } from './rolagem.js';
 import { BASE, limita, usaCalma, usaMidia } from './util.js';
 
@@ -16,6 +17,7 @@ const LISTA = [
   { id: 'forbs', ramo: 'marcenaria', a: true, em: 4.96, nome: 'Forbs Móveis Planejados', faz: 'Os ambientes aparecem por tipo, perto do pedido de orçamento.', nota: 'Institucional', cor: '#a35cf5' },
 ];
 const N = LISTA.length;
+const EMENDA = 0.7; // os últimos instantes de cada vídeo voltam ao começo dele (só servem para repetir)
 
 export function Vitrine() {
   const raiz = React.useRef(null);
@@ -24,6 +26,7 @@ export function Vitrine() {
   // No celular o computador é só um fundo: ali fica a imagem parada, sem gastar vídeo.
   const largo = usaMidia('(min-width: 640px)');
   const st = React.useRef(null);
+  const vaiRef = React.useRef(null);
   const aoCarregar = React.useRef(null);
   // Os vídeos só baixam quando precisam: o primeiro ao chegar perto e, depois, sempre uma adiante.
   const [perto, mudaPerto] = React.useState(-1);
@@ -42,12 +45,14 @@ export function Vitrine() {
     const q = gsap.utils.selector(el);
     const fio = q('.vitrine__fio i');
     const telas = q('.vitrine__telas').map((g) => [...g.children].map((f) => ({ f, get filme() { return f.querySelector('video'); }, sombra: f.lastElementChild })));
-    const est = { p: 0 };
     const pos = telas.map(() => ({ v: 0 })); // onde cada tela está: 0 = primeiro projeto, 1 = segundo...
     let atual = 0, naTela = false, ritmo = 1;
-    const toca = (filme, ve) => {
+    // Um vídeo acabou quando chega na emenda. O último projeto não acaba: fica repetindo.
+    const parte = (filme) => (filme?.duration ? limita(filme.currentTime / (filme.duration - EMENDA)) : 0);
+    const acabou = (filme, k) => k < N - 1 && parte(filme) >= 1;
+    const toca = (filme, ve, k) => {
       if (!filme?.src) return;
-      if (ve && naTela) { if (filme.paused) filme.play().catch(() => {}); }
+      if (ve && naTela && !acabou(filme, k)) { if (filme.paused) filme.play().catch(() => {}); }
       else if (!filme.paused) filme.pause();
       if (!ve && filme.currentTime > 0) filme.currentTime = 0;
     };
@@ -59,7 +64,7 @@ export function Vitrine() {
           const sai = k === N - 1 ? 0 : limita(v - k);
           const ve = entra > 0 && sai < 1;
           f.style.visibility = ve ? 'visible' : 'hidden';
-          toca(filme, ve);
+          toca(filme, ve, k);
           if (!ve) return;
           f.style.transform = `translate3d(0,${(1 - entra) * 101 - sai * 22}%,0)`;
           sombra.style.opacity = sai * 0.55;
@@ -78,7 +83,22 @@ export function Vitrine() {
         gsap.to(o, { v: i, duration: 1.15, delay: g * 0.07, ease: andando ? 'power2.out' : 'power2.inOut', overwrite: true, onUpdate: pinta });
       });
     };
-    const barras = () => fio.forEach((f, k) => { f.style.transform = `scaleX(${limita(est.p - k)})`; });
+    // Passa para o próximo quando o vídeo termina, se a pessoa não estiver mexendo na página.
+    let mexeu = 0, passando = 0;
+    const mexe = () => { mexeu = performance.now(); };
+    const gestos = ['wheel', 'touchstart', 'touchmove', 'keydown', 'pointerdown'];
+    gestos.forEach((n) => addEventListener(n, mexe, { passive: true }));
+    const confere = () => {
+      const filmes = telas.map((folhas) => folhas[atual].filme).filter((f) => f?.src);
+      const quanto = filmes.length ? Math.min(...filmes.map(parte)) : 0;
+      fio.forEach((f, k) => { f.style.transform = `scaleX(${k < atual ? 1 : k === atual ? quanto : 0})`; });
+      filmes.forEach((f) => { if (!f.paused && acabou(f, atual)) f.pause(); });
+      const t = performance.now();
+      if (quanto < 1 || atual === N - 1 || !st.current?.isActive || t - mexeu < 900 || t - passando < 2600) return;
+      if (el.querySelector('.vitrine__abrir:is(:hover, :focus-visible)') || document.querySelector('dialog[open], [role=dialog]')) return;
+      passando = t;
+      vaiRef.current(atual + 1);
+    };
     const io = new IntersectionObserver(([e]) => { naTela = e.isIntersecting; pinta(); }, { rootMargin: '10%' });
     io.observe(el);
     // Quem rola mais rápido vê o site passar mais rápido, sem solavanco.
@@ -87,17 +107,18 @@ export function Vitrine() {
       if (!naTela || !st.current) return;
       // De tempos em tempos confere os vídeos: se o navegador pausou algum, ele volta a tocar.
       if (++quadros % 20 === 0) pinta();
-      const quer = limita(1 + Math.abs(st.current.getVelocity()) / 900, 1, 2.6);
+      confere();
+      const quer = performance.now() - passando < 2600 ? 1 : limita(1 + Math.abs(st.current.getVelocity()) / 900, 1, 2.6);
       ritmo += (quer - ritmo) * 0.05;
       const r = Math.round(ritmo * 10) / 10;
       telas.forEach((folhas) => folhas.forEach(({ filme }) => { if (filme && !filme.paused && filme.playbackRate !== r) filme.playbackRate = r; }));
     };
     gsap.ticker.add(acelera);
     aoCarregar.current = pinta;
-    const a = gsap.to(est, { p: N, ease: 'none', onUpdate: barras, scrollTrigger: { trigger: el, start: 'top 64px', end: 'bottom bottom', scrub: 1, onUpdate: (t) => escolhe(t.progress * N), onRefresh: (t) => escolhe(t.progress * N) } });
-    st.current = a.scrollTrigger;
+    const gatilho = ScrollTrigger.create({ trigger: el, start: 'top 64px', end: 'bottom bottom', onUpdate: (t) => escolhe(t.progress * N), onRefresh: (t) => escolhe(t.progress * N) });
+    st.current = gatilho;
     pinta();
-    return () => { st.current = null; aoCarregar.current = null; io.disconnect(); gsap.ticker.remove(acelera); a.scrollTrigger.kill(); a.kill(); gsap.killTweensOf(pos); };
+    return () => { st.current = null; aoCarregar.current = null; io.disconnect(); gsap.ticker.remove(acelera); gatilho.kill(); gsap.killTweensOf(pos); gestos.forEach((n) => removeEventListener(n, mexe)); };
   }, [calma]);
 
   const vai = (i) => {
@@ -105,6 +126,7 @@ export function Vitrine() {
     const { start, end } = st.current;
     rola(start + ((i + 0.25) / N) * (end - start));
   };
+  vaiRef.current = vai;
   const s = LISTA[ativo];
 
   const telas = (tipo) => (

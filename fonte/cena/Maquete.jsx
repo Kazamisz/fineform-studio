@@ -45,11 +45,16 @@ export function Maquete({ ramos, r, partes, icone }) {
   React.useEffect(() => {
     const el = quadro.current, pg = pagina.current, cx = caixa.current;
     let y = 0, ix = 0, iy = 0, ax = 0, ay = 0;
+    // Se a página ficou maior que o quadro, ela passeia sozinha: tudo o que foi marcado aparece.
+    let vez = 0, desde = performance.now(), visto = null;
     const para = enquantoVisivel(cx, () => {
+      const agora = performance.now();
+      if (foco.current !== visto) { visto = foco.current; desde = agora; vez = 0; }
+      else if (agora - desde > 3200 && !calma) { desde = agora; vez = vez === 1 ? 0 : 1; visto = foco.current = null; }
       const alvo = foco.current && foco.current !== 'zap' && pg.querySelector(`[data-parte=${foco.current}]`);
       const max = Math.max(0, pg.offsetHeight - el.clientHeight);
-      const quer = alvo ? limita(alvo.offsetTop + alvo.offsetHeight / 2 - el.clientHeight * 0.46, 0, max) : 0;
-      y += (quer - y) * (calma ? 1 : 0.065);
+      const quer = alvo ? limita(alvo.offsetTop + alvo.offsetHeight / 2 - el.clientHeight * 0.46, 0, max) : vez * max;
+      y += (quer - y) * (calma ? 1 : alvo ? 0.065 : 0.03);
       pg.style.transform = `translate3d(0,${-y.toFixed(2)}px,0)`;
       if (calma) return;
       ix += (ax - ix) * 0.06; iy += (ay - iy) * 0.06;
@@ -73,7 +78,7 @@ export function Maquete({ ramos, r, partes, icone }) {
     <div className="mq__parte" data-parte={id} data-mostra={tem(id) || undefined}><div>{dentro}</div>{Selo({ id })}</div>
   );
   const troca = (campo) => ramos.map((x, i) => <span key={x.id} data-vez={i === r || undefined}>{x[campo]}</span>);
-  const item = (k) => ({ backgroundImage: vistos.includes(r) ? `url(${FOTOS}${ramo.id}-itens.webp)` : undefined, backgroundPosition: `${k * 50}% 0` });
+  const item = (k) => ({ backgroundImage: vistos.includes(r) ? `url(${FOTOS}${ramo.id}-itens.webp)` : undefined, backgroundPosition: `${k * 50}% 30%` });
 
   return (
     <div className="mq" ref={caixa} aria-hidden="true" data-ramo={ramo.id}>

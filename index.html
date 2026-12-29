@@ -60,10 +60,10 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="/fineform-studio/assets/index-9c7da8dc.js"></script>
+    <script type="module" crossorigin src="/fineform-studio/assets/index-266b8f83.js"></script>
     <link rel="stylesheet" crossorigin href="/fineform-studio/assets/index-BlfDD-Qu.css">
-    <link rel="modulepreload" crossorigin href="/fineform-studio/assets/cena-6953047c.js">
-    <link rel="stylesheet" crossorigin href="/fineform-studio/assets/cena-8c13ae05.css">
+    <link rel="modulepreload" crossorigin href="/fineform-studio/assets/cena-9f06af1a.js">
+    <link rel="stylesheet" crossorigin href="/fineform-studio/assets/cena-58c86fae.css">
   </head>
   <body class="bg-[#F4F5F8] text-[#18181B] dark:bg-[#09090B] dark:text-[#F4F4F5] antialiased selection:bg-[#2563EB] selection:text-white">
     <!-- Introdução (fonte/abertura.html e fonte/cena/abertura.js) -->
@@ -87,7 +87,12 @@
     </style>
     <noscript><style>#abertura { display: none; }</style></noscript>
     <div id="abertura" aria-hidden="true"><i class="ab-a"></i><i class="ab-b"></i><svg class="ab-corte" viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="62" y1="0" x2="38" y2="100" /></svg><i class="ab-logo"></i><div class="ab-nome"></div><div class="ab-frase">Criação de sites para negócios locais</div></div>
-    <script>for (const n of ['wheel', 'touchmove']) document.getElementById('abertura').addEventListener(n, (e) => e.preventDefault(), { passive: false });</script>
+    <script>
+      // Toda abertura do site começa na primeira seção, mesmo ao atualizar a página ou com #seção no endereço.
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      for (const n of ['wheel', 'touchmove']) document.getElementById('abertura').addEventListener(n, (e) => e.preventDefault(), { passive: false });
+    </script>
     <!-- fim da introdução -->
     <div id="root"></div>
 

@@ -13,7 +13,7 @@ const ate = async (teste, limite) => { const t = performance.now(); while (!test
 export async function iniciaAbertura(trava, solta) {
   const el = document.getElementById('abertura');
   if (!el) return;
-  const pula = matchMedia('(prefers-reduced-motion: reduce)').matches || scrollY > 40 || (location.hash && location.hash !== '#inicio')
+  const pula = matchMedia('(prefers-reduced-motion: reduce)').matches
     || getComputedStyle(el).visibility === 'hidden'; // a página demorou demais: o CSS já tirou a introdução
   if (pula) { el.remove(); return; }
   el.style.animation = 'none';
