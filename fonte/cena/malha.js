@@ -24,7 +24,7 @@ export class Malha {
   }
 
   /** desenha(ctx, w, h) pinta a forma; area é o lugar dela; destino = {img,x,y,w,h,colunas}. */
-  prepara({ desenha, area, destino, passo = 6 }) {
+  prepara({ desenha, area, destino, passo = 6, quebra = false }) {
     const { dpr } = this;
     this.area = area;
     this.passo = passo;
@@ -34,6 +34,8 @@ export class Malha {
     this.campo = novo(FUNDO, FUNDO * area.h / area.w);
     this.luz = this.campo.getContext('2d').createImageData(this.campo.width, this.campo.height);
     this.pts = [];
+    this.cacos = []; this.soltos = [];
+    if (quebra) this.preparaCacos();
     if (!destino) return;
 
     // Forma A: as células acesas do desenho.
@@ -69,6 +71,58 @@ export class Malha {
       const s2 = Math.abs(Math.sin(i * 311.7) * 24634.6345) % 1;
       const vez = ((p[1] - area.y) / area.h) * 0.3 + s * 0.16;
       this.pts.push({ ax: p[0], ay: p[1], b: b[Math.floor(i * b.length / n)], s, s2, vez });
+    }
+  }
+
+  /** Divide o desenho em pedaços que o cursor pode soltar. Parados, eles não são desenhados. */
+  preparaCacos() {
+    const { molde, dpr, area } = this;
+    const l = this.ladoCaco = Math.max(4, Math.round(this.passo * dpr)); // em pixels da tela, para não deixar frestas
+    const c = novo(Math.ceil(molde.width / l), Math.ceil(molde.height / l));
+    const x = c.getContext('2d', { willReadFrequently: true });
+    x.imageSmoothingQuality = 'high';
+    x.drawImage(molde, 0, 0, molde.width / l, molde.height / l);
+    const d = x.getImageData(0, 0, c.width, c.height).data;
+    for (let j = 0; j < c.height; j++) for (let i = 0; i < c.width; i++) {
+      if (d[(j * c.width + i) * 4 + 3] < 6) continue;
+      const s = Math.abs(Math.sin(i * 127.1 + j * 311.7) * 43758.5453) % 1;
+      this.cacos.push({ sx: i * l, sy: j * l, x: area.x + (i + 0.5) * l / dpr, y: area.y + (j + 0.5) * l / dpr, ox: 0, oy: 0, vx: 0, vy: 0, g: 0, s });
+    }
+  }
+
+  /** Empurra os pedaços perto do cursor e os puxa de volta com uma mola macia. */
+  moveCacos() {
+    const m = this.mouse, raio = limita(this.h * 0.42, 46, 120);
+    // A força vem do movimento: com o cursor parado, as letras se refazem.
+    const dx = m.ax - (m.px ?? m.ax), dy = m.ay - (m.py ?? m.ay);
+    m.px = m.ax; m.py = m.ay;
+    m.gas = Math.max((m.gas || 0) * 0.93, m.alvo ? limita(Math.hypot(dx, dy) / 14) : 0);
+    const soltos = this.soltos = [];
+    for (const q of this.cacos) {
+      const rx = q.x + q.ox - m.ax, ry = q.y + q.oy - m.ay, r = Math.hypot(rx, ry);
+      if (m.gas > 0.02 && r < raio) {
+        const f = (1 - r / raio) ** 1.5 * m.gas * (1.6 + q.s * 2.6);
+        q.vx += (rx / (r || 1)) * f + dx * 0.045 * f;
+        q.vy += (ry / (r || 1)) * f + dy * 0.045 * f;
+      }
+      if (!q.vx && !q.vy && !q.ox && !q.oy) continue;
+      q.vx = (q.vx - q.ox * 0.011) * 0.9; q.vy = (q.vy - q.oy * 0.011) * 0.9;
+      q.ox += q.vx; q.oy += q.vy;
+      if (Math.abs(q.ox) + Math.abs(q.oy) < 0.7 && Math.abs(q.vx) + Math.abs(q.vy) < 0.12) { q.ox = q.oy = q.vx = q.vy = 0; continue; }
+      soltos.push(q);
+    }
+  }
+
+  pintaCacos() {
+    const { ctx, folha, dpr, ladoCaco: l, soltos = [] } = this, lado = l / dpr;
+    for (const q of soltos) ctx.clearRect(q.x - lado / 2, q.y - lado / 2, lado, lado);
+    for (const q of soltos) {
+      const longe = limita(Math.hypot(q.ox, q.oy) / 70), t = lado * (1 - longe * 0.4);
+      ctx.save();
+      ctx.translate(q.x + q.ox, q.y + q.oy);
+      ctx.rotate(longe * (q.s - 0.5) * 2.6);
+      ctx.drawImage(folha, q.sx, q.sy, l, l, -t / 2, -t / 2, t, t);
+      ctx.restore();
     }
   }
 
@@ -125,6 +179,15 @@ export class Malha {
       }
       ctx.globalAlpha = alfa * liso;
       ctx.drawImage(folha, area.x, area.y, area.w, area.h);
+      if (this.cacos.length && entrada >= 1) {
+        // Passos fixos de 1/60 s: mesma velocidade em telas de 60, 120 ou 144 Hz.
+        this.resto = Math.min((this.resto || 0) + Math.min(t - (this.antes ?? t), 60), 60);
+        const passos = Math.floor(this.resto / 16.6);
+        this.resto -= passos * 16.6;
+        for (let i = 0; i < passos; i++) this.moveCacos();
+        this.pintaCacos();
+      }
+      this.antes = t;
     }
 
     if (p <= 0) { ctx.globalAlpha = 1; return; }
@@ -145,13 +208,14 @@ export class Malha {
     ctx.globalAlpha = 1;
   }
 
-  ouveMouse(alvo) {
+  ouveMouse(alvo, comToque = false) {
     const m = this.mouse;
     const mexe = (e) => {
-      if (e.pointerType === 'touch') return;
+      if (e.pointerType === 'touch' && !comToque) return;
       const r = this.canvas.getBoundingClientRect();
       m.ax = e.clientX - r.left - this.sobra;
       m.ay = e.clientY - r.top - this.sobra;
+      if (!m.alvo) { m.px = m.ax; m.py = m.ay; }
       if (m.forca < 0.02) { m.x = m.ax; m.y = m.ay; }
       m.alvo = 1;
     };

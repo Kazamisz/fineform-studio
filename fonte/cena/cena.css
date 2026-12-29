@@ -69,7 +69,7 @@ html.lenis, html.lenis body { height: auto; }
 
 /* 2. Vitrine */
 .vitrine { position: relative; border-bottom: 1px solid var(--c-linha); }
-.vitrine:not([data-calma]) { height: calc(var(--n) * 215vh + 100vh); }
+.vitrine:not([data-calma]) { height: calc(var(--n) * 165vh + 100vh); }
 .vitrine__fixo { position: relative; overflow: hidden; }
 .vitrine:not([data-calma]) .vitrine__fixo { position: sticky; top: 64px; height: calc(100vh - 64px); height: calc(100svh - 64px); }
 .vitrine__luz { position: absolute; inset: 0; background: radial-gradient(60% 75% at 68% 58%, var(--cor), transparent 72%); opacity: .2; transition: --cor .6s; }
@@ -89,7 +89,7 @@ html.lenis, html.lenis body { height: auto; }
 .vitrine__folha:first-child { visibility: visible; }
 .vitrine[data-calma] .vitrine__folha:not([data-vez]) { visibility: hidden; }
 .vitrine__folha > i { position: absolute; inset: 0; background: #05060a; opacity: 0; }
-.vitrine .vitrine__folha > img { position: absolute; inset: 0 0 auto; width: 100%; height: auto; max-width: none; will-change: transform; }
+.vitrine__folha > img, .vitrine__folha > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; pointer-events: none; }
 .vitrine .janela__barra { position: relative; }
 .vitrine .janela__barra > span { position: absolute; left: 60px; opacity: 0; transition: opacity .7s; }
 .vitrine .janela__barra > span[data-vez] { opacity: 1; }
@@ -326,3 +326,22 @@ html.lenis, html.lenis body { height: auto; }
 .dark .processo__brilho { opacity: .7; }
 @keyframes respira { to { opacity: .4; } }
 @media (prefers-reduced-motion: reduce) { .processo__brilho { animation: none; } .processo__cena { transition: none; } }
+
+.assinatura { position: relative; }
+.assinatura canvas { position: absolute; max-width: none; pointer-events: none; }
+footer:has(.assinatura) { overflow-x: clip; }
+
+/* Luz leve em volta dos cards, sempre na cor de cada projeto. */
+.palco__janela, .vitrine__pc, .vitrine__cel, .maquete, .project-tile { --brilho: #3b82f6; --forca: 34%; }
+.dark :is(.palco__janela, .vitrine__pc, .vitrine__cel, .maquete, .project-tile) { --forca: 46%; }
+.vitrine__pc, .vitrine__cel { --brilho: var(--cor); }
+.palco__janela { --brilho: #a35cf5; }
+.maquete { --brilho: var(--ramo); transition: --brilho .9s ease; }
+.palco__janela, .vitrine__pc, .vitrine__cel, .maquete { box-shadow: 0 0 0 1px color-mix(in srgb, var(--brilho) 40%, var(--c-linha)), 0 0 20px color-mix(in srgb, var(--brilho) calc(var(--forca) * .7), transparent), 0 0 84px 4px color-mix(in srgb, var(--brilho) calc(var(--forca) * .8), transparent), var(--c-sombra); }
+.project-tile { box-shadow: 0 0 0 1px color-mix(in srgb, var(--brilho) 24%, transparent), 0 0 34px color-mix(in srgb, var(--brilho) calc(var(--forca) * .5), transparent); transition: box-shadow .7s ease, border-color .4s; }
+@media (hover: hover) { .project-tile:hover { box-shadow: 0 0 0 1px color-mix(in srgb, var(--brilho) 55%, transparent), 0 0 56px 2px color-mix(in srgb, var(--brilho) var(--forca), transparent); } }
+.project-tile:has(img[src*='/bola-7/']) { --brilho: #3fae7c; }
+.project-tile:has(img[src*='/arranque/']) { --brilho: #ffc31a; }
+.project-tile:has(img[src*='/pink-belly/'], img[src*='/vaidosa/']) { --brilho: #e14c92; }
+.project-tile:has(img[src*='/forbs/']) { --brilho: #a35cf5; }
+.project-tile:has(img[src*='/cedro/']) { --brilho: #d99a4e; }

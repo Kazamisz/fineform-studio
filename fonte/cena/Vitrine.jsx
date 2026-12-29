@@ -1,10 +1,10 @@
-// Vitrine: a janela fica presa e, conforme a rolagem, cada site é percorrido quase inteiro
-// antes de o próximo subir por cima. As tiras longas vêm de fonte/tiras.py.
+// Vitrine: a janela fica presa e a rolagem troca de site. Cada site aparece em movimento,
+// com as animações originais, em um vídeo leve e sem controles (gravado por fonte/gravar.js).
+// Rolar a página adianta o vídeo; só o site que está na tela toca.
 import { React, h } from './react.js';
 import { gsap } from './gsap.js';
 import { rola } from './rolagem.js';
-import { BASE, limita, trecho, usaCalma } from './util.js';
-import medidas from './telas.json';
+import { BASE, limita, trecho, usaCalma, usaMidia } from './util.js';
 
 const SITES = '/fineform-studio/sites/';
 const LISTA = [
@@ -16,24 +16,18 @@ const LISTA = [
 ];
 const N = LISTA.length;
 
-/** Passo da página dentro da janela: sai devagar, anda constante e chega devagar. */
-function passo(t, m = 0.16) {
-  t = limita(t);
-  const v = 1 / (1 - m);
-  if (t < m) return (v * t * t) / (2 * m);
-  if (t > 1 - m) return 1 - (v * (1 - t) ** 2) / (2 * m);
-  return v * (t - m / 2);
-}
-
 export function Vitrine() {
   const raiz = React.useRef(null);
   const [ativo, mudaAtivo] = React.useState(0);
   const calma = usaCalma();
+  // No celular o computador é só um fundo: ali fica a imagem parada, sem gastar vídeo.
+  const largo = usaMidia('(min-width: 1024px)');
   const st = React.useRef(null);
-  // As tiras são grandes: carrega a primeira ao chegar perto e, depois, sempre uma adiante.
+  const aoCarregar = React.useRef(null);
+  // Os vídeos só baixam quando precisam: o primeiro ao chegar perto e, depois, sempre uma adiante.
   const [perto, mudaPerto] = React.useState(-1);
   React.useEffect(() => {
-    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { mudaPerto((v) => Math.max(v, 1)); io.disconnect(); } }, { rootMargin: '1200px' });
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { mudaPerto((v) => Math.max(v, 1)); io.disconnect(); } }, { rootMargin: '400px' });
     io.observe(raiz.current);
     return () => io.disconnect();
   }, []);
@@ -44,46 +38,51 @@ export function Vitrine() {
     const el = raiz.current;
     const q = gsap.utils.selector(el);
     const fio = q('.vitrine__fio i');
-    const telas = q('.vitrine__telas').map((g) => ({
-      g, alto: 1,
-      folhas: [...g.children].map((f) => ({ f, img: f.firstElementChild, sombra: f.lastElementChild, h: 1 })),
-    }));
+    const telas = q('.vitrine__telas').map((g) => [...g.children].map((f) => ({ f, filme: f.querySelector('video'), sombra: f.lastElementChild })));
     const est = { p: 0 };
-    let atual = 0;
+    let atual = 0, naTela = false, ritmo = 1;
+    const toca = (filme, ve) => {
+      if (!filme?.src) return;
+      if (ve && naTela) { if (filme.paused) filme.play().catch(() => {}); }
+      else if (!filme.paused) filme.pause();
+      if (!ve && filme.currentTime > 0) filme.currentTime = 0;
+    };
     const pinta = () => {
       const p = est.p;
-      const i = limita(Math.floor(p + 0.12), 0, N - 1);
+      const i = limita(Math.floor(p + 0.16), 0, N - 1);
       if (i !== atual) { atual = i; mudaAtivo(i); }
-      telas.forEach(({ alto, folhas }, g) => {
+      telas.forEach((folhas, g) => {
         // O celular vem um instante depois do computador, para os dois não andarem colados.
         const q = p - g * 0.02;
-        folhas.forEach(({ f, img, sombra, h: altura }, k) => {
-          const entra = k === 0 ? 1 : trecho(q, k - 0.24, k + 0.02);
-          const sai = k === N - 1 ? 0 : trecho(q, k + 0.76, k + 1.02);
+        folhas.forEach(({ f, filme, sombra }, k) => {
+          const entra = k === 0 ? 1 : trecho(q, k - 0.34, k + 0.02);
+          const sai = k === N - 1 ? 0 : trecho(q, k + 0.66, k + 1.02);
           const ve = entra > 0 && sai < 1;
           f.style.visibility = ve ? 'visible' : 'hidden';
+          toca(filme, ve);
           if (!ve) return;
           f.style.transform = `translate3d(0,${(1 - entra) * 101 - sai * 22}%,0)`;
           sombra.style.opacity = sai * 0.55;
-          const anda = passo((q - k - 0.03) / (k === N - 1 ? 0.9 : 0.72));
-          img.style.transform = `translate3d(0,${-anda * Math.max(0, altura - alto)}px,0)`;
         });
       });
       fio.forEach((f, k) => { f.style.transform = `scaleX(${limita(p - k)})`; });
     };
-    const mede = () => {
-      telas.forEach((t) => {
-        t.alto = t.g.clientHeight;
-        t.folhas.forEach((x) => { x.h = x.img.offsetHeight; });
-      });
-      pinta();
+    const io = new IntersectionObserver(([e]) => { naTela = e.isIntersecting; pinta(); }, { rootMargin: '10%' });
+    io.observe(el);
+    // Quem rola mais rápido vê o site passar mais rápido, sem solavanco.
+    const acelera = () => {
+      if (!naTela || !st.current) return;
+      const quer = limita(1 + Math.abs(st.current.getVelocity()) / 900, 1, 2.6);
+      ritmo += (quer - ritmo) * 0.05;
+      const r = Math.round(ritmo * 10) / 10;
+      telas.forEach((folhas) => folhas.forEach(({ filme }) => { if (filme && !filme.paused && filme.playbackRate !== r) filme.playbackRate = r; }));
     };
-    const ro = new ResizeObserver(mede);
-    telas.forEach((t) => ro.observe(t.g));
+    gsap.ticker.add(acelera);
+    aoCarregar.current = pinta;
     const a = gsap.to(est, { p: N, ease: 'none', onUpdate: pinta, scrollTrigger: { trigger: el, start: 'top 64px', end: 'bottom bottom', scrub: 1 } });
     st.current = a.scrollTrigger;
-    mede();
-    return () => { st.current = null; ro.disconnect(); a.scrollTrigger.kill(); a.kill(); };
+    pinta();
+    return () => { st.current = null; aoCarregar.current = null; io.disconnect(); gsap.ticker.remove(acelera); a.scrollTrigger.kill(); a.kill(); };
   }, [calma]);
 
   const vai = (i) => {
@@ -96,11 +95,12 @@ export function Vitrine() {
   const telas = (tipo) => (
     <div className="vitrine__telas" data-de={tipo}>
       {LISTA.map((x, i) => {
-        const [w, a] = medidas[`${x.id}-${tipo}`];
+        const base = `${BASE}cena/${x.id}-${tipo}`;
+        const roda = !calma && (tipo === 'cel' || largo);
         return (
           <div key={x.id} className="vitrine__folha" data-vez={(calma && i === ativo) || undefined}>
-            <img src={i <= perto ? `${BASE}cena/${x.id}-${tipo}.webp` : undefined} width={w} height={a}
-              alt={i === ativo && tipo === 'pc' ? `Página do site ${x.nome}` : ''} decoding="async" />
+            <img src={i <= perto ? `${base}.webp` : undefined} alt={i === ativo && tipo === 'pc' ? `Abertura do site ${x.nome}` : ''} decoding="async" />
+            {roda && <video src={i <= perto ? `${base}.mp4` : undefined} muted loop playsInline preload="auto" disablePictureInPicture tabIndex={-1} aria-hidden="true" />}
             <i aria-hidden="true" />
           </div>
         );
