@@ -7,12 +7,13 @@ import { rola } from './rolagem.js';
 import { BASE, limita, usaCalma, usaMidia } from './util.js';
 
 const SITES = '/fineform-studio/sites/';
+// ramo é a palavra grande do título; em é a largura dela (em "em"), para cada uma encher a coluna.
 const LISTA = [
-  { id: 'bacia', ramo: 'um pet shop', nome: 'Bacia', faz: 'O dono escolhe banho, tosa ou escovação, e o pedido segue pronto para o WhatsApp.', nota: 'Demonstração', cor: '#3f8cff' },
-  { id: 'bola-7', ramo: 'um restaurante', nome: 'Restaurante Bola 7', faz: 'O cardápio fica à mão no celular e a reserva de mesa vai pelo WhatsApp.', nota: 'Reservas', cor: '#3fae7c' },
-  { id: 'arranque', ramo: 'uma academia', nome: 'Arranque Academia', faz: 'Quem nunca treinou encontra a modalidade e pede uma visita.', nota: 'Demonstração', cor: '#ffc31a' },
-  { id: 'vaidosa', ramo: 'uma loja de roupas', nome: 'Vaidosa Plus Size', faz: 'O cliente busca a peça por categoria, vê as fotos e chama a loja no WhatsApp.', nota: 'Catálogo', cor: '#d6407f' },
-  { id: 'forbs', ramo: 'uma marcenaria', nome: 'Forbs Móveis Planejados', faz: 'Os ambientes aparecem por tipo, perto do pedido de orçamento.', nota: 'Institucional', cor: '#a35cf5' },
+  { id: 'bacia', ramo: 'pet shop', em: 3.8, nome: 'Bacia', faz: 'O dono escolhe banho, tosa ou escovação, e o pedido segue pronto para o WhatsApp.', nota: 'Demonstração', cor: '#3f8cff' },
+  { id: 'bola-7', ramo: 'restaurante', em: 5.08, nome: 'Restaurante Bola 7', faz: 'O cardápio fica à mão no celular e a reserva de mesa vai pelo WhatsApp.', nota: 'Reservas', cor: '#3fae7c' },
+  { id: 'arranque', ramo: 'academia', a: true, em: 4.26, nome: 'Arranque Academia', faz: 'Quem nunca treinou encontra a modalidade e pede uma visita.', nota: 'Demonstração', cor: '#ffc31a' },
+  { id: 'vaidosa', ramo: 'loja de roupas', a: true, em: 5.95, nome: 'Vaidosa Plus Size', faz: 'O cliente busca a peça por categoria, vê as fotos e chama a loja no WhatsApp.', nota: 'Catálogo', cor: '#d6407f' },
+  { id: 'forbs', ramo: 'marcenaria', a: true, em: 4.96, nome: 'Forbs Móveis Planejados', faz: 'Os ambientes aparecem por tipo, perto do pedido de orçamento.', nota: 'Institucional', cor: '#a35cf5' },
 ];
 const N = LISTA.length;
 
@@ -129,11 +130,15 @@ export function Vitrine() {
         <div className="vitrine__miolo">
           <h2 className="vitrine__titulo font-display">
             <span className="sr-only">Se você tem um negócio local, seu site pode ser assim.</span>
-            <span aria-hidden="true">Se você tem</span>
-            <span aria-hidden="true" className="vitrine__roda">
-              {LISTA.map((x, i) => <span key={x.id} data-pos={i === ativo ? 'agora' : i < ativo ? 'antes' : 'depois'}>{x.ramo},</span>)}
+            <span aria-hidden="true">Se você tem um<i className="vitrine__a" data-tem={s.a || undefined}>a</i></span>
+            <span aria-hidden="true" className="vitrine__roda" style={{ '--em': s.em }}>
+              {LISTA.map((x, i) => (
+                <span key={x.id} data-pos={i === ativo ? 'agora' : i < ativo ? 'antes' : 'depois'} style={{ '--em': x.em }}>
+                  {[...`${x.ramo},`].map((c, k) => <b key={k} style={{ '--k': k }}>{c}</b>)}
+                </span>
+              ))}
             </span>
-            <span aria-hidden="true">seu site pode ser assim.</span>
+            <span aria-hidden="true">seu site pode <br />ser assim.</span>
           </h2>
 
           <div className="vitrine__cena">

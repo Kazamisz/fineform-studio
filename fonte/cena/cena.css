@@ -77,12 +77,18 @@ html.lenis, html.lenis body { height: auto; }
 @property --cor { syntax: '<color>'; inherits: true; initial-value: #2563eb; }
 .vitrine { transition: --cor 1.2s ease; }
 .vitrine__miolo { position: relative; display: grid; gap: clamp(14px, 2.4svh, 28px); max-width: 1280px; height: 100%; margin: 0 auto; padding: clamp(18px, 3svh, 40px) 16px; }
-.vitrine__titulo { font-size: clamp(1.75rem, 7.4vw, 2.4rem); font-weight: 700; line-height: 1.08; letter-spacing: -.03em; color: var(--c-tinta); }
+/* O tipo de negócio é a palavra que manda: enche a largura da coluna, na cor do projeto. */
+.vitrine__titulo { --t: min(7.8vw, 4.8svh, 3.2rem); --teto: calc(var(--t) * 2.1); --tom: color-mix(in oklab, var(--cor) 74%, #000); container-type: inline-size; font-size: var(--t); font-weight: 750; line-height: 1.04; letter-spacing: -.04em; color: var(--c-tinta); }
+.dark .vitrine__titulo { --tom: color-mix(in oklab, var(--cor) 86%, #fff); }
 .vitrine__titulo > span[aria-hidden] { display: block; }
-.vitrine__roda { position: relative; height: 1.16em; overflow: hidden; }
-.vitrine__roda span { position: absolute; inset: 0 auto auto 0; white-space: nowrap; transition: transform 1s var(--c-sai), opacity .7s, filter .8s; }
-.vitrine__roda [data-pos=antes] { transform: translateY(-105%); opacity: 0; filter: blur(8px); }
-.vitrine__roda [data-pos=depois] { transform: translateY(105%); opacity: 0; filter: blur(8px); }
+.vitrine__titulo br { display: none; }
+.vitrine__a { font-style: normal; opacity: 0; transition: opacity .5s .2s; }
+.vitrine__a[data-tem] { opacity: 1; }
+.vitrine__roda { position: relative; height: calc(min(100cqw / var(--em), var(--teto)) * 1.02); margin-block: .06em .1em; clip-path: inset(-.1em -1em -.24em -.2em); transition: height 1s var(--c-sai); }
+.vitrine__roda > span { position: absolute; left: -.03em; bottom: 0; font-size: min(100cqw / var(--em), var(--teto)); font-weight: 800; line-height: 1; letter-spacing: -.045em; white-space: pre; color: var(--tom); }
+.vitrine__roda b { display: inline-block; font-weight: inherit; white-space: pre; text-shadow: 0 .02em 0 color-mix(in srgb, var(--tom) 45%, transparent), 0 .08em .3em color-mix(in srgb, var(--tom) 22%, transparent); transition: transform .95s var(--c-sai) calc(var(--k) * 24ms), opacity .4s calc(var(--k) * 24ms); }
+.vitrine__roda [data-pos=antes] b { transform: translateY(-125%) rotate(-6deg); opacity: 0; }
+.vitrine__roda [data-pos=depois] b { transform: translateY(125%) rotate(6deg); opacity: 0; }
 .vitrine__telas { position: absolute; inset: 0; }
 .vitrine__folha { position: absolute; inset: 0; overflow: hidden; visibility: hidden; background: var(--c-linha); will-change: transform; }
 .vitrine__folha[data-vez] { visibility: visible; }
@@ -97,9 +103,9 @@ html.lenis, html.lenis body { height: auto; }
 .vitrine__ficha { grid-area: 1 / 1; transition: opacity .7s, transform .9s var(--c-sai), filter .7s; }
 .vitrine__ficha[data-pos=antes] { opacity: 0; transform: translateY(-14px); filter: blur(6px); }
 .vitrine__ficha[data-pos=depois] { opacity: 0; transform: translateY(14px); filter: blur(6px); }
-.vitrine__ficha h3 { font-size: 1.25rem; font-weight: 650; letter-spacing: -.02em; color: var(--c-tinta); }
-.vitrine__ficha p { margin-top: 6px; max-width: 42ch; font-size: .95rem; line-height: 1.55; color: var(--c-apoio); }
-.vitrine__abrir { display: inline-flex; align-items: center; min-height: 44px; margin-top: 14px; padding: 0 18px; border-radius: 12px; font-size: .875rem; font-weight: 600; color: var(--c-tinta); }
+.vitrine__ficha h3 { font-size: clamp(1.5rem, 2.2vw, 2rem); font-weight: 750; line-height: 1.08; letter-spacing: -.035em; color: var(--c-tinta); }
+.vitrine__ficha p { margin-top: 8px; max-width: 38ch; font-size: clamp(1rem, 1.3vw, 1.16rem); line-height: 1.5; color: var(--c-apoio); }
+.vitrine__abrir { display: inline-flex; align-items: center; min-height: 44px; margin-top: 14px; padding: 0 22px; border-radius: 12px; font-size: 1rem; font-weight: 650; color: var(--c-tinta); }
 .vitrine__fio { display: flex; gap: 6px; margin-top: 12px; }
 .vitrine__fio button { flex: 1; padding: 14px 0; border: 0; background: none; cursor: pointer; }
 .vitrine__fio button:focus-visible { outline: 2px solid var(--c-azul); outline-offset: 2px; }
@@ -115,8 +121,9 @@ html.lenis, html.lenis body { height: auto; }
   .vitrine__fio { margin-top: 4px; }
 }
 @media (min-width: 1024px) {
-  .vitrine__miolo { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); grid-template-rows: 1fr auto; column-gap: 56px; padding-inline: 32px; align-items: end; }
-  .vitrine__titulo { align-self: center; font-size: clamp(1.6rem, 2.45vw, 2.35rem); }
+  .vitrine__miolo { grid-template-columns: minmax(0, 1fr) minmax(0, 1.68fr); grid-template-rows: 1fr auto; column-gap: 48px; padding-inline: 32px; align-items: end; }
+  .vitrine__titulo { --t: min(3.7vw, 7svh, 4.4rem); align-self: center; }
+  .vitrine__titulo br { display: inline; }
   .vitrine__cena { position: relative; grid-column: 2; grid-row: 1 / 3; align-self: center; padding: 0 84px 40px 0; width: min(100%, calc((100svh - 230px) * 1.6 + 84px)); justify-self: end; }
   .vitrine__cel { position: absolute; right: 0; bottom: 0; width: 25%; }
   .vitrine__lado { grid-column: 1; padding-bottom: 12px; }
@@ -182,7 +189,7 @@ html.lenis, html.lenis body { height: auto; }
   .vitrine__ficha p, .processo__sai, .processo__cena figcaption { display: none; }
   .vitrine__pc { display: none !important; }
   .processo__miolo { gap: 12px; padding-block: 16px; }
-  .processo__titulo, .vitrine__titulo { font-size: 1.5rem; }
+  .processo__titulo { font-size: 1.5rem; }
   .processo__etapas li { padding: 5px 0; }
   .processo__etapas h3 { font-size: 1rem; }
   .processo__etapas p { padding-top: 4px; font-size: .875rem; line-height: 1.45; }
@@ -217,7 +224,7 @@ html.lenis, html.lenis body { height: auto; }
 .zap-flutuante:focus-visible { outline: 2px solid var(--c-azul); outline-offset: 3px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .pergunta__resposta, .pergunta button i, .pergunta button i::after, .vitrine, .vitrine__roda span, .vitrine__ficha, .processo__etapas li > div, .zap-flutuante { transition: none; }
+  .pergunta__resposta, .pergunta button i, .pergunta button i::after, .vitrine, .vitrine__roda, .vitrine__roda b, .vitrine__a, .vitrine__ficha, .processo__etapas li > div, .zap-flutuante { transition: none; }
 }
 
 /* 6. Orçamento */
@@ -378,7 +385,7 @@ html.lenis, html.lenis body { height: auto; }
 
 /* Orçamento: a página montada acompanha enquanto as escolhas passam. */
 @media (min-width: 1024px) { .orcamento__lado { position: sticky; top: 88px; align-self: start; } }
-@media (min-width: 1600px) and (min-height: 860px) { .vitrine__miolo { max-width: 1480px; } .vitrine__titulo { font-size: 2.7rem; } }
+@media (min-width: 1600px) and (min-height: 860px) { .vitrine__miolo { max-width: 1480px; } }
 
 /* Processo: luz leve em volta do card. Azul durante a criação, âmbar da Cedro quando o site fica no ar. */
 @property --brilho { syntax: '<color>'; inherits: true; initial-value: #3b82f6; }
@@ -419,5 +426,4 @@ html.custom-cursor-active.custom-cursor-active, html.custom-cursor-active.custom
 }
 @media (min-width: 640px) and (max-width: 1023px) and (max-height: 760px) {
   .vitrine__ficha p { display: none; }
-  .vitrine__titulo { font-size: 1.6rem; }
 }
