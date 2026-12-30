@@ -155,8 +155,9 @@ html.lenis, html.lenis body { height: auto; }
 
 .cena { container-type: inline-size; }
 .cena__papel { position: absolute; inset: 0; opacity: 0; background:
-  linear-gradient(var(--c-linha), var(--c-linha)) 0 7.5% / 100% 1px no-repeat,
-  linear-gradient(var(--c-bloco), var(--c-bloco)) 5.6% 3.2% / 9% 2.6% no-repeat; }
+  linear-gradient(var(--c-linha), var(--c-linha)) 0 9.4% / 100% 1px no-repeat,
+  linear-gradient(var(--c-bloco), var(--c-bloco)) 3.6% 3.2% / 9% 2.6% no-repeat,
+  linear-gradient(var(--c-bloco), var(--c-bloco)) 0 100% / 50% 90.6% no-repeat; }
 .fala { position: absolute; display: grid; place-items: center start; border-radius: 1.8cqw; background: var(--c-fala); color: var(--c-tinta); font-size: clamp(10.5px, 2.15cqw, 17px); line-height: 1.35; }
 .fala > span { grid-area: 1 / 1; padding: 0 2.6cqw; }
 .fala--a, .fala--c1, .fala--c2, .fala--c3 { background: #2563eb; color: #fff; }
@@ -167,8 +168,8 @@ html.lenis, html.lenis body { height: auto; }
 .fala--c3 { left: 62%; top: 76%; width: 33%; height: 12%; }
 .fala__vira { position: absolute; left: 0; opacity: 0; font-weight: 700; white-space: nowrap; }
 .fala--a .fala__vira { left: 50%; translate: -50%; padding: 0; font-size: 1.2cqw; }
-.fala--b .fala__vira { padding-left: 1.4cqw; font-size: 3.4cqw; }
-.fala--c1 .fala__vira, .fala--c2 .fala__vira, .fala--c3 .fala__vira { bottom: 11.4cqw; font-size: 2.6cqw; }
+.fala--b .fala__vira { width: 100%; padding: 0 1.4cqw; font-size: 4cqw; line-height: 1.15; white-space: normal; }
+.fala--c1 .fala__vira, .fala--c2 .fala__vira, .fala--c3 .fala__vira { padding-left: 1.4cqw; font-size: 2.6cqw; line-height: 1; }
 .cena__estado { margin-left: auto; font-size: 11.5px; font-weight: 650; color: var(--c-apoio); }
 .cena__estado--b { margin-left: 0; position: relative; width: 0; opacity: 0; white-space: nowrap; direction: rtl; color: #15803d; }
 .dark .cena__estado--b { color: #4ade80; }
@@ -393,7 +394,7 @@ html.lenis, html.lenis body { height: auto; }
 /* Processo: luz leve em volta do card. Azul durante a criação, âmbar da Cedro quando o site fica no ar. */
 @property --brilho { syntax: '<color>'; inherits: true; initial-value: #3b82f6; }
 .processo__cena { --brilho: #3b82f6; position: relative; isolation: isolate; transition: --brilho 1.6s ease; }
-.processo__cena[data-noar] { --brilho: #d99a4e; }
+.processo__cena[data-noar] { --brilho: #c98b63; }
 .processo__cena > .janela { box-shadow: 0 0 0 1px color-mix(in srgb, var(--brilho) 45%, var(--c-linha)), var(--c-sombra); }
 .processo__brilho { position: absolute; z-index: -1; inset: 0; aspect-ratio: 1.52; border-radius: 14px; pointer-events: none; opacity: .5; box-shadow: 0 0 22px color-mix(in srgb, var(--brilho) 55%, transparent), 0 0 90px 6px color-mix(in srgb, var(--brilho) 50%, transparent); animation: respira 5s ease-in-out infinite alternate; }
 .dark .processo__brilho { opacity: .7; }
@@ -417,7 +418,7 @@ footer:has(.assinatura) { overflow-x: clip; }
 .project-tile:has(img[src*='/arranque/']) { --brilho: #ffc31a; }
 .project-tile:has(img[src*='/pink-belly/'], img[src*='/vaidosa/']) { --brilho: #e14c92; }
 .project-tile:has(img[src*='/forbs/']) { --brilho: #a35cf5; }
-.project-tile:has(img[src*='/cedro/']) { --brilho: #d99a4e; }
+.project-tile:has(img[src*='/cedro/']) { --brilho: #c98b63; }
 
 /* O cursor da página é o personalizado: nenhum botão das cenas traz o original de volta. */
 html.custom-cursor-active.custom-cursor-active, html.custom-cursor-active.custom-cursor-active * { cursor: none; }

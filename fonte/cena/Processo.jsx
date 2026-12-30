@@ -29,11 +29,11 @@ export function Processo({ etapas }) {
       q('.fala').forEach((f, i) => tl.from(f, { autoAlpha: 0, y: 18, duration: 0.3, ease: 'sine.out' }, i * 0.14));
       // 2. Cada mensagem assume o lugar dela na página
       const lugar = {
-        a: { left: '87.6%', top: '1.3%', width: '7.4%', height: '5%' },
-        b: { left: '5%', top: '16.6%', width: '55%', height: '7%' },
-        c1: { left: '5%', top: '29.6%', width: '29.4%', height: '68.7%' },
-        c2: { left: '35.3%', top: '29.6%', width: '29.4%', height: '68.7%' },
-        c3: { left: '65.6%', top: '29.6%', width: '29.4%', height: '68.7%' },
+        a: { left: '88.5%', top: '2%', width: '7.7%', height: '5.3%' },
+        b: { left: '56.1%', top: '15.6%', width: '38.3%', height: '19.4%' },
+        c1: { left: '56.1%', top: '38.6%', width: '38.3%', height: '17.3%' },
+        c2: { left: '56.1%', top: '57.4%', width: '38.3%', height: '7.6%' },
+        c3: { left: '56.1%', top: '66.4%', width: '38.3%', height: '7.6%' },
       };
       tl.to(q('.cena__papel'), { opacity: 1, duration: 0.6 }, 1);
       Object.entries(lugar).forEach(([k, v], i) => {
@@ -97,7 +97,7 @@ export function Processo({ etapas }) {
                 {fala('c1', 'O corte', 'Corte')}
                 {fala('c2', 'A barba', 'Barba')}
                 {fala('c3', 'E os dois juntos', 'Corte e barba')}
-                <img className="cena__foto" src={BASE + 'cena/cedro-pc-2.webp'} alt="" decoding="async" />
+                <img className="cena__foto" src={BASE + 'cena/cedro-pc-3.webp'} alt="" decoding="async" />
               </div>
             </div>
           </figure>
