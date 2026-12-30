@@ -46,6 +46,10 @@ s = s[:i] + '(0,H.jsx)(`div`,{className:`palco-coluna lg:col-span-6`,children:(0
 troca('(0,H.jsx)(K,{projects:p', '(0,H.jsx)(Cena.Vitrine,{}),(0,H.jsx)(K,{projects:p')
 troca('(0,H.jsx)(X,{}),', '(0,H.jsx)(Cena.Processo,{etapas:Y}),(0,H.jsx)(Cena.Perguntas,{}),')
 
+# Coleção: os cards nascem com a rolagem, no lugar da entrada rápida que surgia de repente.
+troca('(0,H.jsx)(`div`,{"data-testid":`portfolio-bento-grid`', '(0,H.jsx)(Cena.Colecao,{"data-testid":`portfolio-bento-grid`')
+troca('(gu.article,{layout:!0,initial:{opacity:0,y:14},whileInView:{opacity:1,y:0},viewport:{once:!0,amount:.12},transition:{duration:.35,delay:Math.min(t*.05,.2),ease:[.16,1,.3,1]}', '(gu.article,{layout:`position`,transition:{duration:.6,ease:[.16,1,.3,1]}')
+
 # Títulos que entram em foco.
 for t in ('Sites para negócios de diferentes segmentos.',):
     s, n = re.subn(r'\(0,H\.jsx\)\(`h2`,(\{className:`[^`]*`,children:`' + re.escape(t) + '`)', r'(0,H.jsx)(Cena.Titulo,\1', s)

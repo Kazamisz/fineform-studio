@@ -2,6 +2,7 @@ import './cena.css';
 import { usarReact } from './react.js';
 import { Palco } from './Palco.jsx';
 import { Vitrine } from './Vitrine.jsx';
+import { Colecao } from './Colecao.jsx';
 import { Processo } from './Processo.jsx';
 import { Titulo } from './Titulo.jsx';
 import { Perguntas } from './Perguntas.jsx';
@@ -16,5 +17,5 @@ export function montar(React) {
   usarReact(React);
   ligaRolagem();
   iniciaAbertura(trava, solta);
-  return { Palco, Vitrine, Processo, Titulo, Perguntas, Assinatura, ZapFlutuante, Orcamento, rola };
+  return { Palco, Vitrine, Colecao, Processo, Titulo, Perguntas, Assinatura, ZapFlutuante, Orcamento, rola };
 }
