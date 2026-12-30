@@ -65,6 +65,10 @@ troca('(0,H.jsxs)(`div`,{className:`footer-base', '(0,H.jsx)(Cena.Assinatura,{})
 msg = 'Oi, Cauan! Vi o portfólio da Fineform e gostaria de um orçamento para o site do meu negócio. Como podemos começar?'
 troca('s&&(0,H.jsx)(ed,{project:s', '(0,H.jsx)(Cena.ZapFlutuante,{icone:`%s`,href:zapFineform+`?text=`+encodeURIComponent(`%s`)}),s&&(0,H.jsx)(ed,{project:s' % (icone, msg))
 
+# A Fineform atende sem limite de cidade ou região (pedido do Cauan, 30/12/2026).
+troca('children:[`Araçatuba, SP e região `,(0,H.jsx)(`span`,{"aria-hidden":`true`,children:`·`}),` `,(0,H.jsx)', 'children:[(0,H.jsx)')
+troca('Sites, catálogos e agendamentos para negócios de Araçatuba e região.', 'Sites, catálogos e agendamentos para negócios locais.')
+
 nome = f'index-{marca(s.encode())}.js'
 (RAIZ / 'assets' / nome).write_text(s, encoding='utf8')
 
