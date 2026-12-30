@@ -451,3 +451,7 @@ html.custom-cursor-active.custom-cursor-active, html.custom-cursor-active.custom
 
 /* Coleção de projetos (Colecao.jsx move os cards com a rolagem) */
 [data-testid=portfolio-bento-grid] { position: relative; }
+
+/* Seleção: os textos não podem ser selecionados; imagens e campos de digitar, sim (reforço em selecao.js) */
+html, body, body *, body *::before, body *::after { -webkit-user-select: none !important; user-select: none !important; }
+body :is(input, textarea, [contenteditable=true], img, video, canvas) { -webkit-user-select: text !important; user-select: text !important; }
